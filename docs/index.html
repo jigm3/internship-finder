@@ -59,6 +59,23 @@
   button.ask { display: block; margin-top: 6px; font: inherit; font-size: 12px; background: none; color: var(--accent); border: 1px solid var(--accent); border-radius: 7px; padding: 3px 10px; cursor: pointer; white-space: nowrap; }
   .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 8px; font-size: 13px; opacity: 0; transition: opacity .2s; pointer-events: none; }
   .toast.on { opacity: .95; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 12px; }
+  .tab { font: inherit; font-weight: 600; background: none; border: 1px solid transparent; color: var(--muted); border-radius: 9px; padding: 7px 14px; cursor: pointer; }
+  .tab.on { background: var(--panel); border-color: var(--line); color: var(--ink); }
+  .tab span { font-weight: 400; color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+  body.saved .feedOnly { display: none; }
+  body:not(.saved) .savedOnly { display: none; }
+  .addform { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin-bottom: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .addform label { display: grid; gap: 4px; font-size: 12px; color: var(--muted); }
+  .addform input { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+  .addform .wide { grid-column: 1 / -1; }
+  .addform .actions { grid-column: 1 / -1; display: flex; gap: 8px; }
+  .btn { font: inherit; font-weight: 600; font-size: 13px; border-radius: 8px; padding: 7px 14px; cursor: pointer; border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+  button.star { display: block; margin-top: 6px; font: inherit; font-size: 12px; background: none; border: none; color: var(--muted); cursor: pointer; padding: 0; }
+  button.star[aria-pressed=true] { color: var(--c); font-weight: 600; }
+  button.remove { display: block; margin-top: 6px; font: inherit; font-size: 12px; background: none; border: none; color: var(--muted); cursor: pointer; padding: 0; text-decoration: underline; }
+  .tM { background: var(--c-soft); color: var(--c); }
   select.status { padding: 4px 6px; font-size: 13px; }
   .note { width: 100%; margin-top: 6px; font: inherit; font-size: 12.5px; color: var(--ink); background: transparent; border: none; border-bottom: 1px dashed var(--line); padding: 2px 0; }
   .note:focus { outline: none; border-bottom-color: var(--accent); }
@@ -84,10 +101,26 @@
     <div class="stats" id="stats"></div>
   </header>
 
+  <nav class="tabs">
+    <button class="tab on" id="tabAll">All listings<span id="nAll"></span></button>
+    <button class="tab" id="tabSaved">Saved<span id="nSaved"></span></button>
+  </nav>
+
+  <form class="addform" id="addForm" hidden>
+    <label class="wide">Link to the posting *<input type="url" id="fUrl" required placeholder="https://…"></label>
+    <label>Company *<input id="fCompany" required></label>
+    <label>Role *<input id="fTitle" required></label>
+    <label>Location<input id="fLoc" placeholder="e.g. NYC"></label>
+    <label>Term<input id="fTerm" placeholder="e.g. Summer 2027"></label>
+    <label>Deadline<input type="date" id="fDue"></label>
+    <label class="wide">Note<input id="fNote" placeholder="Who referred you, what to mention…"></label>
+    <div class="actions"><button class="btn primary" type="submit">Save internship</button><button class="btn" type="button" id="fCancel">Cancel</button></div>
+  </form>
+
   <section class="controls">
     <div class="row"><input type="search" id="q" placeholder="Search company, role, reason…"></div>
-    <div class="row"><label class="k">Tier</label><span id="tiers"></span></div>
-    <div class="row"><label class="k">Metro</label><span id="metros"></span></div>
+    <div class="row feedOnly"><label class="k">Tier</label><span id="tiers"></span></div>
+    <div class="row feedOnly"><label class="k">Metro</label><span id="metros"></span></div>
     <div class="row">
       <label class="k">Status</label>
       <select id="status">
@@ -98,18 +131,19 @@
         <option value="applied">Applied</option>
         <option value="skip">Skipped</option>
       </select>
-      <select id="term"><option value="">Any term</option></select>
-      <label class="toggle"><input type="checkbox" id="onlyNew"> New since last visit</label>
-      <label class="toggle"><input type="checkbox" id="showClosed"> Show closed</label>
-      <label class="toggle"><input type="checkbox" id="hideCoop"> Hide co-ops</label>
+      <select id="term" class="feedOnly"><option value="">Any term</option></select>
+      <label class="toggle feedOnly"><input type="checkbox" id="onlyNew"> New since last visit</label>
+      <label class="toggle feedOnly"><input type="checkbox" id="showClosed"> Show closed</label>
+      <label class="toggle feedOnly"><input type="checkbox" id="hideCoop"> Hide co-ops</label>
     </div>
   </section>
 
   <div class="meta">
     <span id="count"></span>
     <span>
+      <button id="addBtn" class="savedOnly" title="Add an internship you found yourself">+ Add an internship</button>
       <button id="copyQueue" title="Copy every Interested listing as one request for Claude">Copy Interested for Claude</button>
-      <button id="export" title="Download your statuses and notes">Export statuses</button>
+      <button id="export" title="Download your statuses, notes and saved internships">Export</button>
       <button id="importBtn" title="Load statuses from another device">Import</button>
       <input type="file" id="importFile" accept="application/json" hidden>
     </span>
@@ -132,7 +166,7 @@
     Listings from <a href="https://github.com/SimplifyJobs/Summer2027-Internships">SimplifyJobs</a> and
     <a href="https://github.com/zapplyjobs/Internships-2027">Zapply Internships 2027</a> (data by Zapply).
     Tiers and reasons are automated estimates, so check each posting's eligibility before applying.
-    Statuses and notes are saved in this browser; use Export/Import to move them.
+    Statuses, notes and saved internships are kept in this browser; use Export/Import to move them to another device.
   </footer>
 </div>
 
@@ -143,11 +177,12 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
-let data = [], marks = store.get("finder.marks", {});
+let data = [], marks = store.get("finder.marks", {}), custom = store.get("finder.custom", []);
 const prevVisit = store.get("finder.lastVisit", 0);
 store.set("finder.lastVisit", Math.floor(Date.now() / 1000));
 const state = { q: "", tiers: new Set(["A", "B", "C"]), metros: new Set(), status: "open", term: "",
-  onlyNew: false, showClosed: false, hideCoop: false, sort: "tier", dir: 1 };
+  onlyNew: false, showClosed: false, hideCoop: false, sort: "tier", dir: 1, view: "all" };
+const viewStatus = { all: "open", saved: "" };
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -173,31 +208,52 @@ function chips(el, values, set, labelFn) {
 
 function isNew(r) { return prevVisit && r.first_seen > prevVisit; }
 
+function savedRows() {
+  const live = new Set(data.map((r) => r.id));
+  const feed = data.filter((r) => (marks[r.id] || {}).saved);
+  // Saved listings that later dropped out of the feed still show, from the snapshot taken when starred.
+  const gone = Object.entries(marks).filter(([id, m]) => m.saved && m.snap && !live.has(id))
+    .map(([id, m]) => ({ ...m.snap, id, active: false }));
+  return [...custom, ...feed, ...gone];
+}
+const allRows = () => [...data, ...custom, ...savedRows().filter((r) => !data.some((x) => x.id === r.id) && !r.mine)];
+const findRow = (id) => allRows().find((r) => r.id === id);
+
 function render() {
   const q = state.q.toLowerCase();
-  let rows = data.filter((r) => {
+  const saved = state.view === "saved";
+  const pool = saved ? savedRows() : data;
+  $("nAll").textContent = data.filter((r) => r.active).length;
+  $("nSaved").textContent = savedRows().length;
+  let rows = pool.filter((r) => {
     const m = marks[r.id] || {};
+    const st = m.status || "none";
+    if (state.status === "open" && !(st === "none" || st === "interested")) return false;
+    if (state.status && state.status !== "open" && st !== state.status) return false;
+    if (q && !(r.company + " " + r.title + " " + (r.why || "") + " " + (m.note || "")).toLowerCase().includes(q)) return false;
+    if (saved) return true;
     if (!state.tiers.has(r.tier)) return false;
     if (state.metros.size && !r.metros.some((x) => state.metros.has(x))) return false;
     if (state.term && !(r.terms || []).includes(state.term)) return false;
     if (!state.showClosed && !r.active) return false;
     if (state.hideCoop && /\bco-?op\b/i.test(r.title)) return false;
     if (state.onlyNew && !isNew(r)) return false;
-    const st = m.status || "none";
-    if (state.status === "open" && !(st === "none" || st === "interested")) return false;
-    if (state.status && state.status !== "open" && st !== state.status) return false;
-    if (q && !(r.company + " " + r.title + " " + (r.why || "") + " " + (m.note || "")).toLowerCase().includes(q)) return false;
     return true;
   });
   const key = {
-    posted: (r) => r.posted || r.first_seen, tier: (r) => "ABC".indexOf(r.tier), company: (r) => r.company.toLowerCase(),
+    posted: (r) => r.posted || r.first_seen, tier: (r) => "MABC".indexOf(r.tier), company: (r) => r.company.toLowerCase(),
     loc: (r) => r.metros.join(), term: (r) => (r.terms || []).join(), status: (r) => (marks[r.id] || {}).status || "",
   }[state.sort];
   const recency = (r) => r.posted || r.first_seen;
   rows.sort((a, b) => ((key(a) > key(b) ? 1 : key(a) < key(b) ? -1 : 0) * state.dir) || recency(b) - recency(a));
 
-  $("count").textContent = `${rows.length} of ${data.length} listings`;
-  if (!rows.length) { $("rows").innerHTML = `<tr><td colspan="7" class="empty">Nothing matches these filters.</td></tr>`; return; }
+  $("count").textContent = saved ? `${rows.length} saved` : `${rows.length} of ${data.length} listings`;
+  if (!rows.length) {
+    $("rows").innerHTML = `<tr><td colspan="7" class="empty">${saved && !pool.length
+      ? "Nothing saved yet. Star listings with ☆ Save, or add one you found with “+ Add an internship”."
+      : "Nothing matches these filters."}</td></tr>`;
+    return;
+  }
   $("rows").innerHTML = rows.map((r) => {
     const m = marks[r.id] || {};
     const flags = [...(r.flags || []), ...(r.active ? [] : ["Closed"])].map((f) => `<span class="flag">${esc(f)}</span>`).join("");
@@ -206,15 +262,17 @@ function render() {
       <td><select class="status">
         ${[["none", "To review"], ["interested", "Interested"], ["applied", "Applied"], ["skip", "Skip"]]
           .map(([v, l]) => `<option value="${v}" ${(m.status || "none") === v ? "selected" : ""}>${l}</option>`).join("")}
-      </select></td>
-      <td><span class="tier t${r.tier}" title="${TIER_LABEL[r.tier]}">${r.tier}</span></td>
+      </select>
+      ${r.mine ? `<button class="remove">Remove</button>`
+        : `<button class="star" aria-pressed="${!!m.saved}">${m.saved ? "★ Saved" : "☆ Save"}</button>`}</td>
+      <td><span class="tier t${r.tier}" title="${r.mine ? "Added by you" : TIER_LABEL[r.tier]}">${r.mine ? "Mine" : r.tier}</span></td>
       <td><span class="co">${esc(r.company)}</span>${isNew(r) ? '<span class="newb">NEW</span>' : ""}
         <div class="role">${esc(r.title)}</div>
         ${r.why ? `<div class="why">${esc(r.why)}</div>` : ""}${flags}
         <input class="note" placeholder="Add a note…" value="${esc(m.note || "")}"></td>
       <td class="c-loc"><div>${esc(r.metros.join(", "))}</div><div class="muted" style="font-size:12px">${esc(locs)}</div></td>
       <td class="num">${esc((r.terms || []).join(", ") || "—")}</td>
-      <td class="num c-posted">${ago(r.posted || r.first_seen)}</td>
+      <td class="num c-posted">${r.mine ? (r.due ? "Due " + esc(r.due) : "Added " + ago(r.first_seen)) : ago(r.posted || r.first_seen)}</td>
       <td><a class="apply" href="${esc(r.url)}" target="_blank" rel="noopener">Apply ↗</a>
         <button class="ask" title="Copy a request to paste into Claude">Apply with Claude</button></td>
     </tr>`;
@@ -239,14 +297,30 @@ async function copy(text, msg) {
 }
 const askLine = (r) => `- ${r.company} | ${r.title} | ${r.metros.join(", ")} | ${r.url} | id ${r.id}`;
 $("rows").addEventListener("click", (e) => {
+  const id = e.target.closest("tr")?.dataset.id;
+  if (!id) return;
+  if (e.target.classList.contains("star")) {
+    const r = data.find((x) => x.id === id), on = !(marks[id] || {}).saved;
+    const snap = r && { company: r.company, title: r.title, url: r.url, locations: r.locations, metros: r.metros,
+      terms: r.terms, tier: r.tier, why: r.why, flags: r.flags, posted: r.posted, first_seen: r.first_seen };
+    mark(id, on ? { saved: true, snap } : { saved: false });
+    toast(on ? "Saved" : "Removed from Saved"); render(); return;
+  }
+  if (e.target.classList.contains("remove")) {
+    const r = custom.find((x) => x.id === id);
+    if (r && confirm(`Remove ${r.company} – ${r.title} from Saved?`)) {
+      custom = custom.filter((x) => x.id !== id); store.set("finder.custom", custom); render();
+    }
+    return;
+  }
   if (!e.target.classList.contains("ask")) return;
-  const r = data.find((x) => x.id === e.target.closest("tr").dataset.id);
+  const r = findRow(id);
   mark(r.id, { status: "interested" }); 
   copy(`Use apply-assist for this internship:\n${askLine(r)}`, "Copied — paste it into Claude");
   render();
 });
 $("copyQueue").onclick = () => {
-  const q = data.filter((r) => r.active && (marks[r.id] || {}).status === "interested");
+  const q = allRows().filter((r) => r.active && (marks[r.id] || {}).status === "interested");
   if (!q.length) return toast("Mark some listings Interested first");
   copy(`Use apply-assist for these internships, one at a time:\n${q.map(askLine).join("\n")}`, `Copied ${q.length} listings — paste into Claude`);
 };
@@ -261,17 +335,53 @@ document.querySelectorAll("th[data-sort]").forEach((th) => th.onclick = () => {
   th.textContent += state.dir > 0 ? " ↑" : " ↓";
   render();
 });
+function setView(v) {
+  viewStatus[state.view] = state.status;
+  state.view = v; state.status = viewStatus[v]; $("status").value = state.status;
+  document.body.classList.toggle("saved", v === "saved");
+  $("tabAll").classList.toggle("on", v === "all"); $("tabSaved").classList.toggle("on", v === "saved");
+  if (v !== "saved") $("addForm").hidden = true;
+  render();
+}
+$("tabAll").onclick = () => setView("all");
+$("tabSaved").onclick = () => setView("saved");
+$("addBtn").onclick = () => { $("addForm").hidden = false; $("fUrl").focus(); };
+$("fCancel").onclick = () => { $("addForm").reset(); $("addForm").hidden = true; };
+function guessCompany(url) {
+  try {
+    const u = new URL(url), h = u.hostname, seg = u.pathname.split("/").filter(Boolean);
+    let name = "";
+    if (/greenhouse\.io|lever\.co|ashbyhq\.com|workable\.com|smartrecruiters\.com/.test(h)) name = seg[0] || "";
+    else if (/myworkdayjobs\.com/.test(h)) name = h.split(".")[0];
+    else name = h.replace(/^(www|careers|jobs|apply)\./, "").split(".")[0];
+    return name.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  } catch { return ""; }
+}
+$("fUrl").addEventListener("change", () => { if (!$("fCompany").value) $("fCompany").value = guessCompany($("fUrl").value); });
+$("addForm").onsubmit = (e) => {
+  e.preventDefault();
+  const loc = $("fLoc").value.trim(), term = $("fTerm").value.trim();
+  const r = { id: "m:" + Date.now().toString(36), mine: true, source: "Mine", active: true,
+    company: $("fCompany").value.trim(), title: $("fTitle").value.trim(), url: $("fUrl").value.trim(),
+    locations: loc ? [loc] : [], metros: loc ? [loc] : [], terms: term ? [term] : [], tier: "M",
+    due: $("fDue").value, first_seen: Math.floor(Date.now() / 1000), flags: [] };
+  custom.unshift(r); store.set("finder.custom", custom);
+  if ($("fNote").value.trim()) mark(r.id, { note: $("fNote").value.trim() });
+  $("addForm").reset(); $("addForm").hidden = true; toast("Saved to your list"); render();
+};
 $("export").onclick = () => {
   const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([JSON.stringify(marks, null, 1)], { type: "application/json" }));
-  a.download = "internship-statuses.json"; a.click();
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ version: 2, marks, custom }, null, 1)], { type: "application/json" }));
+  a.download = "internship-finder-backup.json"; a.click();
 };
 $("importBtn").onclick = () => $("importFile").click();
 $("importFile").onchange = async (e) => {
   try {
-    const incoming = JSON.parse(await e.target.files[0].text());
-    for (const [id, m] of Object.entries(incoming)) if (!marks[id] || (m.t || 0) > (marks[id].t || 0)) marks[id] = m;
-    store.set("finder.marks", marks); render();
+    const file = JSON.parse(await e.target.files[0].text());
+    const inMarks = file.version ? file.marks : file;  // older exports held statuses only
+    for (const [id, m] of Object.entries(inMarks || {})) if (!marks[id] || (m.t || 0) > (marks[id].t || 0)) marks[id] = m;
+    for (const r of file.custom || []) if (!custom.some((x) => x.id === r.id)) custom.push(r);
+    store.set("finder.marks", marks); store.set("finder.custom", custom); render(); toast("Imported");
   } catch { alert("That file couldn't be read."); }
 };
 
