@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internship Finder</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6b66; --line: #e4e3df;
+    --accent: #0f6e5c; --accent-soft: #e3f1ed;
+    --a: #0f6e5c; --a-soft: #e3f1ed; --b: #3a5fa8; --b-soft: #e6ecf7; --c: #8a5a14; --c-soft: #f6eddd;
+    --new: #c2410c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151514; --panel: #1e1e1c; --ink: #ecebe6; --muted: #9a9a93; --line: #31312e;
+      --accent: #5fc4ad; --accent-soft: #1d3330;
+      --a: #5fc4ad; --a-soft: #1d3330; --b: #8fb0ee; --b-soft: #1f2840; --c: #e0b46e; --c-soft: #3a2e1a;
+      --new: #fb923c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 28px 20px 60px; }
+  header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+  h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); }
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; min-width: 92px; }
+  .stat b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: 12px; }
+  .controls { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 12px; margin-bottom: 14px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .row label.k { color: var(--muted); font-size: 12px; width: 56px; }
+  input[type=search], select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+  input[type=search] { flex: 1; min-width: 220px; }
+  .chip { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 4px 11px; cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .toggle { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); cursor: pointer; }
+  .meta { display: flex; justify-content: space-between; align-items: center; color: var(--muted); margin: 6px 2px 10px; flex-wrap: wrap; gap: 8px; }
+  .meta button { font: inherit; font-size: 12px; background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 6px; padding: 3px 8px; cursor: pointer; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--line); cursor: pointer; user-select: none; white-space: nowrap; }
+  td { padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  tr.closed td { opacity: .5; }
+  tr.skip td { opacity: .45; }
+  .tier { display: inline-block; font-weight: 700; font-size: 12px; border-radius: 6px; padding: 2px 7px; }
+  .tA { background: var(--a-soft); color: var(--a); } .tB { background: var(--b-soft); color: var(--b); } .tC { background: var(--c-soft); color: var(--c); }
+  .co { font-weight: 600; }
+  .role { margin-top: 1px; }
+  .why { color: var(--muted); font-size: 12.5px; margin-top: 3px; }
+  .flag { display: inline-block; font-size: 11.5px; color: var(--muted); border: 1px dashed var(--line); border-radius: 5px; padding: 0 6px; margin: 4px 4px 0 0; }
+  .newb { color: var(--new); font-size: 11px; font-weight: 700; margin-left: 6px; letter-spacing: .03em; }
+  .muted { color: var(--muted); }
+  .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  a.apply { display: inline-block; background: var(--accent); color: var(--panel); text-decoration: none; font-weight: 600; font-size: 13px; border-radius: 7px; padding: 5px 12px; white-space: nowrap; }
+  button.ask { display: block; margin-top: 6px; font: inherit; font-size: 12px; background: none; color: var(--accent); border: 1px solid var(--accent); border-radius: 7px; padding: 3px 10px; cursor: pointer; white-space: nowrap; }
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 8px; font-size: 13px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.on { opacity: .95; }
+  select.status { padding: 4px 6px; font-size: 13px; }
+  .note { width: 100%; margin-top: 6px; font: inherit; font-size: 12.5px; color: var(--ink); background: transparent; border: none; border-bottom: 1px dashed var(--line); padding: 2px 0; }
+  .note:focus { outline: none; border-bottom-color: var(--accent); }
+  .empty { padding: 40px; text-align: center; color: var(--muted); }
+  footer { margin-top: 22px; color: var(--muted); font-size: 12.5px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 760px) {
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+    td { border: none; padding: 4px 14px; }
+    td.c-loc div { display: inline; } td.c-loc div + div::before { content: " · "; } td.c-posted::before { content: "Posted "; color: var(--muted); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Internship Finder</h1>
+      <div class="sub">Health, health-tech &amp; healthcare finance · undergrad-eligible · target metros · <span id="updated">loading…</span></div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <section class="controls">
+    <div class="row"><input type="search" id="q" placeholder="Search company, role, reason…"></div>
+    <div class="row"><label class="k">Tier</label><span id="tiers"></span></div>
+    <div class="row"><label class="k">Metro</label><span id="metros"></span></div>
+    <div class="row">
+      <label class="k">Status</label>
+      <select id="status">
+        <option value="open">To review + Interested</option>
+        <option value="">All</option>
+        <option value="none">To review</option>
+        <option value="interested">Interested</option>
+        <option value="applied">Applied</option>
+        <option value="skip">Skipped</option>
+      </select>
+      <select id="term"><option value="">Any term</option></select>
+      <label class="toggle"><input type="checkbox" id="onlyNew"> New since last visit</label>
+      <label class="toggle"><input type="checkbox" id="showClosed"> Show closed</label>
+      <label class="toggle"><input type="checkbox" id="hideCoop"> Hide co-ops</label>
+    </div>
+  </section>
+
+  <div class="meta">
+    <span id="count"></span>
+    <span>
+      <button id="copyQueue" title="Copy every Interested listing as one request for Claude">Copy Interested for Claude</button>
+      <button id="export" title="Download your statuses and notes">Export statuses</button>
+      <button id="importBtn" title="Load statuses from another device">Import</button>
+      <input type="file" id="importFile" accept="application/json" hidden>
+    </span>
+  </div>
+
+  <table>
+    <thead><tr>
+      <th data-sort="status">Status</th>
+      <th data-sort="tier">Tier ↑</th>
+      <th data-sort="company">Company &amp; role</th>
+      <th data-sort="loc">Location</th>
+      <th data-sort="term">Term</th>
+      <th data-sort="posted">Posted</th>
+      <th></th>
+    </tr></thead>
+    <tbody id="rows"><tr><td colspan="7" class="empty">Loading listings…</td></tr></tbody>
+  </table>
+
+  <footer>
+    Listings from <a href="https://github.com/SimplifyJobs/Summer2027-Internships">SimplifyJobs</a> and
+    <a href="https://github.com/zapplyjobs/Internships-2027">Zapply Internships 2027</a> (data by Zapply).
+    Tiers and reasons are automated estimates, so check each posting's eligibility before applying.
+    Statuses and notes are saved in this browser; use Export/Import to move them.
+  </footer>
+</div>
+
+<div class="toast" id="toast"></div>
+<script>
+const TIER_LABEL = { A: "Best fit", B: "Health industry", C: "Health finance" };
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+let data = [], marks = store.get("finder.marks", {});
+const prevVisit = store.get("finder.lastVisit", 0);
+store.set("finder.lastVisit", Math.floor(Date.now() / 1000));
+const state = { q: "", tiers: new Set(["A", "B", "C"]), metros: new Set(), status: "open", term: "",
+  onlyNew: false, showClosed: false, hideCoop: false, sort: "tier", dir: 1 };
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ago = (t) => {
+  if (!t) return "—";
+  const s = Date.now() / 1000 - t, d = Math.floor(s / 86400);
+  if (s < 3600) return Math.max(1, Math.floor(s / 60)) + "m ago";
+  if (s < 86400) return Math.floor(s / 3600) + "h ago";
+  if (d < 30) return d + "d ago";
+  return Math.floor(d / 30) + "mo ago";
+};
+
+function chips(el, values, set, labelFn) {
+  el.innerHTML = "";
+  for (const v of values) {
+    const b = document.createElement("button");
+    b.className = "chip"; b.textContent = labelFn ? labelFn(v) : v;
+    b.setAttribute("aria-pressed", set.has(v));
+    b.onclick = () => { set.has(v) ? set.delete(v) : set.add(v); b.setAttribute("aria-pressed", set.has(v)); render(); };
+    el.appendChild(b);
+  }
+}
+
+function isNew(r) { return prevVisit && r.first_seen > prevVisit; }
+
+function render() {
+  const q = state.q.toLowerCase();
+  let rows = data.filter((r) => {
+    const m = marks[r.id] || {};
+    if (!state.tiers.has(r.tier)) return false;
+    if (state.metros.size && !r.metros.some((x) => state.metros.has(x))) return false;
+    if (state.term && !(r.terms || []).includes(state.term)) return false;
+    if (!state.showClosed && !r.active) return false;
+    if (state.hideCoop && /\bco-?op\b/i.test(r.title)) return false;
+    if (state.onlyNew && !isNew(r)) return false;
+    const st = m.status || "none";
+    if (state.status === "open" && !(st === "none" || st === "interested")) return false;
+    if (state.status && state.status !== "open" && st !== state.status) return false;
+    if (q && !(r.company + " " + r.title + " " + (r.why || "") + " " + (m.note || "")).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  const key = {
+    posted: (r) => r.posted || r.first_seen, tier: (r) => "ABC".indexOf(r.tier), company: (r) => r.company.toLowerCase(),
+    loc: (r) => r.metros.join(), term: (r) => (r.terms || []).join(), status: (r) => (marks[r.id] || {}).status || "",
+  }[state.sort];
+  const recency = (r) => r.posted || r.first_seen;
+  rows.sort((a, b) => ((key(a) > key(b) ? 1 : key(a) < key(b) ? -1 : 0) * state.dir) || recency(b) - recency(a));
+
+  $("count").textContent = `${rows.length} of ${data.length} listings`;
+  if (!rows.length) { $("rows").innerHTML = `<tr><td colspan="7" class="empty">Nothing matches these filters.</td></tr>`; return; }
+  $("rows").innerHTML = rows.map((r) => {
+    const m = marks[r.id] || {};
+    const flags = [...(r.flags || []), ...(r.active ? [] : ["Closed"])].map((f) => `<span class="flag">${esc(f)}</span>`).join("");
+    const locs = r.locations.slice(0, 2).join("; ") + (r.locations.length > 2 ? ` +${r.locations.length - 2}` : "");
+    return `<tr class="${r.active ? "" : "closed"} ${m.status === "skip" ? "skip" : ""}" data-id="${esc(r.id)}">
+      <td><select class="status">
+        ${[["none", "To review"], ["interested", "Interested"], ["applied", "Applied"], ["skip", "Skip"]]
+          .map(([v, l]) => `<option value="${v}" ${(m.status || "none") === v ? "selected" : ""}>${l}</option>`).join("")}
+      </select></td>
+      <td><span class="tier t${r.tier}" title="${TIER_LABEL[r.tier]}">${r.tier}</span></td>
+      <td><span class="co">${esc(r.company)}</span>${isNew(r) ? '<span class="newb">NEW</span>' : ""}
+        <div class="role">${esc(r.title)}</div>
+        ${r.why ? `<div class="why">${esc(r.why)}</div>` : ""}${flags}
+        <input class="note" placeholder="Add a note…" value="${esc(m.note || "")}"></td>
+      <td class="c-loc"><div>${esc(r.metros.join(", "))}</div><div class="muted" style="font-size:12px">${esc(locs)}</div></td>
+      <td class="num">${esc((r.terms || []).join(", ") || "—")}</td>
+      <td class="num c-posted">${ago(r.posted || r.first_seen)}</td>
+      <td><a class="apply" href="${esc(r.url)}" target="_blank" rel="noopener">Apply ↗</a>
+        <button class="ask" title="Copy a request to paste into Claude">Apply with Claude</button></td>
+    </tr>`;
+  }).join("");
+}
+
+function mark(id, patch) {
+  marks[id] = { ...(marks[id] || {}), ...patch, t: Date.now() };
+  store.set("finder.marks", marks);
+}
+
+$("rows").addEventListener("change", (e) => {
+  const id = e.target.closest("tr")?.dataset.id;
+  if (!id) return;
+  if (e.target.classList.contains("status")) { mark(id, { status: e.target.value }); render(); }
+  if (e.target.classList.contains("note")) mark(id, { note: e.target.value });
+});
+function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 2200); }
+async function copy(text, msg) {
+  try { await navigator.clipboard.writeText(text); toast(msg); }
+  catch { prompt("Copy this and paste it into Claude:", text); }
+}
+const askLine = (r) => `- ${r.company} | ${r.title} | ${r.metros.join(", ")} | ${r.url} | id ${r.id}`;
+$("rows").addEventListener("click", (e) => {
+  if (!e.target.classList.contains("ask")) return;
+  const r = data.find((x) => x.id === e.target.closest("tr").dataset.id);
+  mark(r.id, { status: "interested" }); 
+  copy(`Use apply-assist for this internship:\n${askLine(r)}`, "Copied — paste it into Claude");
+  render();
+});
+$("copyQueue").onclick = () => {
+  const q = data.filter((r) => r.active && (marks[r.id] || {}).status === "interested");
+  if (!q.length) return toast("Mark some listings Interested first");
+  copy(`Use apply-assist for these internships, one at a time:\n${q.map(askLine).join("\n")}`, `Copied ${q.length} listings — paste into Claude`);
+};
+$("q").oninput = (e) => { state.q = e.target.value; render(); };
+$("status").onchange = (e) => { state.status = e.target.value; render(); };
+$("term").onchange = (e) => { state.term = e.target.value; render(); };
+for (const k of ["onlyNew", "showClosed", "hideCoop"]) $(k).onchange = (e) => { state[k] = e.target.checked; render(); };
+document.querySelectorAll("th[data-sort]").forEach((th) => th.onclick = () => {
+  const s = th.dataset.sort;
+  state.dir = state.sort === s ? -state.dir : (s === "posted" ? -1 : 1); state.sort = s;
+  document.querySelectorAll("th[data-sort]").forEach((x) => x.textContent = x.textContent.replace(/ [↑↓]$/, ""));
+  th.textContent += state.dir > 0 ? " ↑" : " ↓";
+  render();
+});
+$("export").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(marks, null, 1)], { type: "application/json" }));
+  a.download = "internship-statuses.json"; a.click();
+};
+$("importBtn").onclick = () => $("importFile").click();
+$("importFile").onchange = async (e) => {
+  try {
+    const incoming = JSON.parse(await e.target.files[0].text());
+    for (const [id, m] of Object.entries(incoming)) if (!marks[id] || (m.t || 0) > (marks[id].t || 0)) marks[id] = m;
+    store.set("finder.marks", marks); render();
+  } catch { alert("That file couldn't be read."); }
+};
+
+fetch("data.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
+  data = d.listings;
+  const gen = new Date(d.generated);
+  $("updated").textContent = "updated " + ago(gen.getTime() / 1000) + (d.scored_by === "rules" ? " · keyword scoring" : "");
+  const active = data.filter((r) => r.active);
+  $("stats").innerHTML = ["A", "B", "C"].map((t) =>
+    `<div class="stat"><b>${active.filter((r) => r.tier === t).length}</b><span>${t} · ${TIER_LABEL[t]}</span></div>`).join("") +
+    `<div class="stat"><b>${prevVisit ? active.filter(isNew).length : "—"}</b><span>New since last visit</span></div>`;
+  chips($("tiers"), ["A", "B", "C"], state.tiers, (t) => `${t} · ${TIER_LABEL[t]}`);
+  const metroOrder = ["NYC", "Philly", "NJ", "Boston", "Chicago", "Seattle", "California", "Remote"];
+  chips($("metros"), metroOrder.filter((m) => data.some((r) => r.metros.includes(m))), state.metros);
+  const terms = [...new Set(data.flatMap((r) => r.terms || []))].sort((a, b) => a.slice(-4) - b.slice(-4) || a.localeCompare(b));
+  $("term").innerHTML += terms.map((t) => `<option>${esc(t)}</option>`).join("");
+  render();
+}).catch(() => { $("rows").innerHTML = `<tr><td colspan="7" class="empty">Couldn't load data.json.</td></tr>`; });
+</script>
+</body>
+</html>
