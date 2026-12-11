@@ -51,6 +51,7 @@
 "AstraZeneca": "healthcare",
 "Astranis": "other",
 "Astro Mechanica": "other",
+"Atlantic Health System": "healthcare",
 "Atlassian": "other",
 "Atoms": "other",
 "Avis Budget Group": "other",
@@ -64,11 +65,13 @@
 "Badger Meter": "other",
 "Bank of Montreal": "finance",
 "Barry's": "other",
+"Basecamp Research": "healthcare",
 "Basis Research Institute": "other",
 "Bask Health": "healthcare",
 "Baxter International": "healthcare",
 "Bedrock Robotics": "other",
 "Benchling": "healthcare",
+"BioMarin": "healthcare",
 "Biogen": "healthcare",
 "BlackRock": "finance",
 "Blackhawk Network Holdings": "other",
@@ -91,10 +94,12 @@
 "ByteDance": "other",
 "C3.ai": "other",
 "CACI": "other",
+"CDPHP": "healthcare",
 "CFS Energy": "other",
 "CHAOS Industries": "other",
 "CHIRP Robotics": "other",
 "CIBC": "finance",
+"CME Group": "other",
 "CTGT": "other",
 "CVS Health": "healthcare",
 "Cadence Design Systems": "other",
@@ -108,6 +113,7 @@
 "Category Labs": "other",
 "Caterpillar": "other",
 "Cell Signaling Technology": "healthcare",
+"Celonis": "other",
 "Cerebras": "other",
 "Cerebras Systems": "other",
 "Certa": "other",
@@ -178,6 +184,7 @@
 "Eulerity": "other",
 "Eversource Energy": "other",
 "Exa": "other",
+"Excellus BCBS": "healthcare",
 "Expedia Group": "other",
 "FHLBank Chicago": "finance",
 "FSH Technologies": "other",
@@ -193,6 +200,8 @@
 "Flagship Pioneering": "finance",
 "Flex": "other",
 "Flow Traders": "finance",
+"Fluor": "other",
+"FormFactor": "other",
 "Formlabs": "other",
 "Forterra": "other",
 "Fortive": "other",
@@ -205,6 +214,7 @@
 "GEICO": "other",
 "GRVTY": "other",
 "GTI Energy": "other",
+"Galaxy": "finance",
 "Garmin": "other",
 "Garner Health": "healthcare",
 "Gecko Robotics": "other",
@@ -236,9 +246,11 @@
 "Heron Power": "other",
 "Hewlett Packard Enterprise": "other",
 "Highmark Health": "healthcare",
+"Hologic": "healthcare",
 "Horizon3.ai": "other",
 "Hudson River Trading": "finance",
 "Humanscale": "other",
+"Humble Robotics": "other",
 "Hypercubic": "other",
 "Hyundai Motor Company": "other",
 "ICF": "other",
@@ -296,6 +308,7 @@
 "Macy's": "other",
 "Madison International Realty": "finance",
 "MakerMaker": "other",
+"Manulife": "finance",
 "Marmon Holdings": "other",
 "Marshall Wace": "finance",
 "Marvell": "other",
@@ -315,6 +328,7 @@
 "Method": "other",
 "Metropolitan Transportation Authority": "other",
 "Microchip Technology": "other",
+"Micron": "other",
 "Micron Technology": "other",
 "Microsoft": "other",
 "Mill": "other",
@@ -387,8 +401,11 @@
 "Pinterest": "other",
 "Pivotal Aero": "other",
 "Pivotal Software": "other",
+"Planet": "other",
+"Planet Labs": "other",
 "Podium Automation": "other",
 "Point72": "finance",
+"Port Authority NY NJ": "other",
 "Powertown": "other",
 "Pramaana Labs": "other",
 "PricewaterhouseCoopers (PwC)": "other",
@@ -505,6 +522,7 @@
 "The New School": "other",
 "The Opus Group": "other",
 "The Tech Interactive": "other",
+"The Travelers Companies": "other",
 "The Voleon Group": "finance",
 "Thea Energy": "other",
 "Thermo Fisher Scientific": "healthcare",
@@ -535,6 +553,7 @@
 "Universal Health Services": "healthcare",
 "University Corporation for Atmospheric Research": "other",
 "University of Phoenix": "other",
+"UntilLabs": "other",
 "Vanguard": "finance",
 "Varda Space": "other",
 "Veeam Software": "other",
@@ -549,6 +568,7 @@
 "Vizient": "healthcare",
 "Voyager Technologies": "other",
 "W.W. Grainger": "other",
+"WSP": "other",
 "Waabi": "other",
 "Warp Sciences": "other",
 "Waters": "healthcare",
@@ -560,6 +580,7 @@
 "WhatNot": "other",
 "White Cap Supply Holdings": "other",
 "William Blair": "finance",
+"Winklevoss Capital": "finance",
 "Withum": "other",
 "Woolpert": "other",
 "Workstream": "other",
@@ -605,6 +626,14 @@
 "tier": "A",
 "why": "Embedded software for insulin delivery devices; fits his medical device interest."
 },
+"s:15bb018d-b34c-43c5-aedd-34e5959886e6": {
+"tier": "A",
+"why": "Research assistant on AI drug discovery; directly matches his computational biology interest."
+},
+"s:1cf44b0c-c143-4947-bd84-fbd79815e2a0": {
+"tier": "A",
+"why": "AI for biology fellowship; machine learning applied to biological data and research."
+},
 "s:21435415-ed4c-40c2-9b2f-16516ed2a96b": {
 "tier": "B",
 "why": "Product operations in health-tech gives healthcare industry operations exposure and process insight."
@@ -612,6 +641,10 @@
 "s:238b4335-e95e-471b-ad55-a3d3da60a5f6": {
 "tier": "A",
 "why": "Software engineering at a healthcare company builds CS skills alongside health-industry exposure."
+},
+"s:28655a91-0db5-42b5-8be7-06e5f1b189cd": {
+"tier": "A",
+"why": "Technology analysis within a health system; software work in healthcare delivery."
 },
 "s:2f789670-e408-4083-8c56-78c3954a15f2": {
 "tier": "A",
@@ -621,6 +654,10 @@
 "tier": "A",
 "why": "Software for automated cell therapy manufacturing; blends coding with biomedical work."
 },
+"s:300cfbb1-e6f0-4949-92fa-e869adb57056": {
+"tier": "A",
+"why": "Data management for clinical education at a health system; combines data skills with clinical exposure."
+},
 "s:3269a8e7-99ce-41bb-bffb-4015d4310f95": {
 "tier": "A",
 "why": "Medical device test engineering at a neurotech firm offers clinical-device exposure and engineering rigor."
@@ -629,9 +666,29 @@
 "tier": "A",
 "why": "Health software engineering; matches his SWE background and health-tech interest."
 },
+"s:34c3e163-4f55-4740-b4d7-42f6d824a310": {
+"tier": "A",
+"why": "Data science at a medical products company; applies his analytics and coding skills to health."
+},
+"s:387fa771-46e8-46ba-9b66-984588f751d3": {
+"tier": "A",
+"why": "AI research co-op at a major hospital system; clinical AI with patient-care relevance."
+},
+"s:3a904ab6-5044-4891-937d-13fd9a05a44a": {
+"tier": "A",
+"why": "Clinical analytics at a major health company; data work tied to patient care outcomes."
+},
+"s:3aa5e0ec-86fc-4b98-8172-3e97fe27c59a": {
+"tier": "B",
+"why": "Operations role at a medical device maker; gives clinical-equipment exposure and health-industry experience."
+},
 "s:3c7a8890-4a68-4d74-aea1-3cf42ad70826": {
 "tier": "A",
 "why": "Web application co-op at a health system builds software skills in clinical care settings."
+},
+"s:3cbca3ae-aa1c-41b7-81c8-5ecc4d2c1a55": {
+"tier": "X",
+"why": ""
 },
 "s:3efa186d-e0bf-4524-bbed-3899a3ea2a5e": {
 "tier": "B",
@@ -641,13 +698,45 @@
 "tier": "B",
 "why": "Patient experience product work offers healthcare delivery exposure relevant to his clinical interests."
 },
+"s:41594944-0d03-4204-81e9-049d182d2825": {
+"tier": "A",
+"why": "AI product engineering for health data; fits his clinical AI and software interests directly."
+},
+"s:42318e96-d742-4296-a6bd-0882841b3b66": {
+"tier": "B",
+"why": "R&D business analytics at a biotech; health-industry analytics with exposure to drug development."
+},
+"s:4457a3bc-0ce3-4869-9d13-4e66ef313c3b": {
+"tier": "X",
+"why": ""
+},
+"s:456b3f6a-4526-4a5d-acbb-fb9aaf020ac2": {
+"tier": "A",
+"why": "AI engineering at a health insurer; applies software and AI skills to healthcare."
+},
+"s:48c39a8a-3a9a-4a08-9c82-c537bfd50f7d": {
+"tier": "A",
+"why": "AI and workflow automation at a major pharma company; pairs AI skills with life sciences."
+},
 "s:48ddcede-c790-46a9-878d-5e906722c469": {
 "tier": "A",
 "why": "Clinical trial site contracts and data reporting offer direct clinical research exposure at a biotech."
 },
+"s:48eb745f-b1c5-47eb-b2db-ee393fff34ef": {
+"tier": "A",
+"why": "Multi-team biotech internship; flexible placement across research and computational work."
+},
+"s:4a17c9f9-f4ae-428d-825d-469b4330e123": {
+"tier": "A",
+"why": "Data governance at a biotech; data infrastructure work within life sciences."
+},
 "s:4a5138ec-1fc8-423f-96e7-16dd90a25c06": {
 "tier": "X",
 "why": ""
+},
+"s:4d983fc4-cb1d-4620-8477-d1ebed7446d2": {
+"tier": "A",
+"why": "Healthcare data analytics at a major insurer; applies his math and CS skills to health systems."
 },
 "s:52a1bad8-5a44-4bf7-a4ef-fe2683e423b5": {
 "tier": "A",
@@ -656,6 +745,14 @@
 "s:540a8cd1-224d-43b7-bcd1-e081d9e57ed7": {
 "tier": "B",
 "why": "Digital IT work at a life sciences instrument maker adds biotech industry exposure."
+},
+"s:5790dda3-bf43-4374-8285-0e489f257cc6": {
+"tier": "A",
+"why": "Software engineering at a medical diagnostics company builds on his SWE background and medtech interest."
+},
+"s:59d16e1b-0972-44ba-b163-be8ba9fa1d6a": {
+"tier": "X",
+"why": ""
 },
 "s:5d76baf6-4844-4194-bbcc-1389f637363d": {
 "tier": "X",
@@ -669,9 +766,17 @@
 "tier": "A",
 "why": "Product engineering in health-tech pairs his software strengths with healthcare domain exposure."
 },
+"s:64fc9e4f-45be-4e8b-96fc-534ec549c7dd": {
+"tier": "B",
+"why": "Digital analytics in pharma operations; health-industry data experience with a bridge to tech."
+},
 "s:663a7c79-649c-400d-b91b-5c791e4bae7e": {
 "tier": "A",
 "why": "Software for medical imaging AI; directly relevant to clinical AI interests."
+},
+"s:66d450d2-ffd0-458d-990b-a4e317c115b9": {
+"tier": "B",
+"why": "Hardware engineering at a life-sciences company; health-industry engineering rather than software."
 },
 "s:6b8e3394-dd09-4734-be54-025c5d544c77": {
 "tier": "A",
@@ -713,6 +818,10 @@
 "tier": "A",
 "why": "AI/ML work at a surgical robotics company aligns directly with his surgery and clinical AI goals."
 },
+"s:9a59ec28-8721-4bbd-918b-da4f9c7eb7b8": {
+"tier": "A",
+"why": "Omics data science at a biotech; direct fit for genomics and computational biology interests."
+},
 "s:9d5b1383-ff73-4c8f-b6f4-0197c46a6c9f": {
 "tier": "B",
 "why": "Health-tech product management builds clinical-industry exposure and cross-functional business experience."
@@ -732,6 +841,10 @@
 "s:a108ad1b-5f10-4f6c-ae91-95ca1c4d865e": {
 "tier": "A",
 "why": "Backend health-tech engineering leverages his systems experience from the stock exchange internship."
+},
+"s:a5acdfe8-d038-472e-bc4d-49b96b756367": {
+"tier": "A",
+"why": "AI and IT work at a life-sciences instrument company; combines his software skills with lab science."
 },
 "s:a628d336-09fd-45c3-bd3c-fcfe8c92c533": {
 "tier": "A",
@@ -753,6 +866,14 @@
 "tier": "A",
 "why": "Healthcare data interchange work; builds data and health IT skills at a major payer."
 },
+"s:b297a1b8-72ee-4294-bfc7-b1b54200763b": {
+"tier": "A",
+"why": "AI engineering at a health insurer; applies software and AI skills to healthcare."
+},
+"s:b6a9b27c-f6d7-4cdb-9dae-ab3489c40d15": {
+"tier": "A",
+"why": "Data science at a health system; applies his coding and analytics skills to healthcare."
+},
 "s:b77305d7-9883-4121-855c-b583a9ee72db": {
 "tier": "X",
 "why": ""
@@ -769,6 +890,10 @@
 "tier": "X",
 "why": ""
 },
+"s:c4157ca6-6683-4211-a89c-4017ce63e8bf": {
+"tier": "A",
+"why": "Software engineering at a hospital operator; builds his software skills in clinical settings."
+},
 "s:c9b6e057-a2e6-4569-82c2-9e595b27ae5b": {
 "tier": "A",
 "why": "Software engineering at a health insurer builds CS skills within healthcare systems."
@@ -776,6 +901,14 @@
 "s:ca9c0ac9-13e8-4efd-b775-a315217ea5b0": {
 "tier": "A",
 "why": "Hardware for brain-computer interface devices; fits his medical device and clinical interests."
+},
+"s:cdbf022a-351c-415b-9363-c101fb564977": {
+"tier": "A",
+"why": "Sequencing software in genomics; combines his CS skills with his genetics lab work."
+},
+"s:d17e5d11-0c99-4b04-8f93-f236cbf56190": {
+"tier": "A",
+"why": "AI research on antibody design; combines machine learning with biology and drug discovery."
 },
 "s:d3e9acbe-429c-41ea-ad4b-0536beab6782": {
 "tier": "B",
@@ -797,9 +930,25 @@
 "tier": "B",
 "why": "Merchant-side health product role provides healthcare marketplace exposure and product experience."
 },
+"s:f6922c6c-c6de-4955-8617-ed66b1eea2a6": {
+"tier": "A",
+"why": "Data management in a rare-disease biotech pairs his data and CS skills with life sciences."
+},
+"s:f7015ad1-d3cf-45a2-ae0f-87c97d1f7db9": {
+"tier": "B",
+"why": "Pharma quality and partner oversight; operational health-industry exposure with regulatory relevance."
+},
+"s:f8463480-8941-40af-8b73-163d87c37eea": {
+"tier": "X",
+"why": ""
+},
 "s:f8929a26-d623-4a1c-b50b-30312cb3b516": {
 "tier": "B",
 "why": "Product management at a health system offers healthcare business and policy exposure."
+},
+"s:f963f57a-5df8-4da3-90d0-1a86719839bb": {
+"tier": "A",
+"why": "Test engineering for medical devices; matches his software testing background and medical device interest."
 },
 "s:f9f21daf-13a6-4cdb-b1f1-5244a1757fa4": {
 "tier": "A",
@@ -817,6 +966,22 @@
 "tier": "X",
 "why": "Research Scientist internships usually require current PhD enrollment, so likely not open to undergraduates."
 },
+"z:oracle-atlantic-health-35126": {
+"tier": "A",
+"why": "Clinical lab internship gives direct hospital exposure supporting his premed and surgical goals."
+},
+"z:oracle-hologic-12916": {
+"tier": "A",
+"why": "New product development for medical devices aligns with his medtech interest and engineering background."
+},
+"z:oracle-hologic-12957": {
+"tier": "A",
+"why": "Software engineering co-op at a diagnostics company builds his CS track within healthcare."
+},
+"z:sr-AbbVie-3743990017189496": {
+"tier": "A",
+"why": "AI/ML applications in biologics R&D combine his software skills with biotech research."
+},
 "z:sr-AbbVie-3743990017314926": {
 "tier": "B",
 "why": "Quality work on medical devices and combination products gives regulated health-industry exposure."
@@ -833,6 +998,22 @@
 "tier": "A",
 "why": "AI/ML work in surgical robotics combines his CS strengths with his surgical career goal."
 },
+"z:sr-Intuitive-744000164650119": {
+"tier": "A",
+"why": "Product data science in medtech fits his math and CS skills and health-tech interest."
+},
+"z:sr-Intuitive-744000164668224": {
+"tier": "A",
+"why": "Analytics engineering in surgical robotics combines his software background with medtech data work."
+},
+"z:sr-Intuitive-744000164668489": {
+"tier": "A",
+"why": "Embedded software for surgical devices combines his systems experience with medical device interests."
+},
+"z:sr-Intuitive-744000164668929": {
+"tier": "A",
+"why": "Software engineering on surgical robotics matches his CS skills and surgical career interest."
+},
 "z:sr-Intuitive-744000165830379": {
 "tier": "A",
 "why": "Computer vision software for surgical robotics directly bridges his software skills and surgery interest."
@@ -844,6 +1025,10 @@
 "z:workable-innovaccer-analytics-6397F9D7BF": {
 "tier": "B",
 "why": "Health-tech data company; product design fits his software and health-tech interests."
+},
+"z:workday-amgen-careers-R-254515": {
+"tier": "B",
+"why": "Biotech operations internship offers industry exposure, though less aligned with his research and CS goals."
 },
 "z:workday-amgen-careers-R-262018": {
 "tier": "B",
@@ -869,9 +1054,25 @@
 "tier": "B",
 "why": "Operations internship at a pharma company; industry exposure, though not clinical or technical."
 },
+"z:workday-astrazeneca-careers-R-266331": {
+"tier": "A",
+"why": "AI and data science in pharma process development fits his CS skills and biotech interest."
+},
+"z:workday-baxter-baxter-JR-207560": {
+"tier": "A",
+"why": "Data scientist co-op in healthcare builds his analytics skills with clinical-adjacent exposure."
+},
+"z:workday-baxter-baxter-JR-214296": {
+"tier": "A",
+"why": "Materials R&D for medical products offers biotech-adjacent research experience in healthcare."
+},
 "z:workday-baxter-baxter-JR-214585": {
 "tier": "A",
 "why": "Product development engineering for healthcare devices fits his medical devices interest."
+},
+"z:workday-baxter-baxter-JR-214618": {
+"tier": "A",
+"why": "Data science in a healthcare products company fits his analytics skills and clinical AI interests."
 },
 "z:workday-biibhr-external-REQ24677": {
 "tier": "A",
@@ -893,6 +1094,10 @@
 "tier": "A",
 "why": "Neuroscience and immunology discovery biology co-op builds biomedical research experience."
 },
+"z:workday-bristolmyerssquibb-bms-R1609303": {
+"tier": "A",
+"why": "Pharmacometric data science blends his math and programming with drug development work."
+},
 "z:workday-bristolmyerssquibb-bms-R1609307": {
 "tier": "A",
 "why": "Computational molecular design combines his computer science skills with drug discovery."
@@ -904,6 +1109,10 @@
 "z:workday-bristolmyerssquibb-bms-R1609430": {
 "tier": "A",
 "why": "Immunology target-validation co-op is direct biomedical research aligned with his premed track."
+},
+"z:workday-bristolmyerssquibb-bms-R1609478": {
+"tier": "A",
+"why": "Single-cell and bulk transcriptomics work directly extends his genetics and computational biology research."
 },
 "z:workday-cvshealth-cvs-health-careers-R1127178": {
 "tier": "X",
