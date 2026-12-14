@@ -1,6 +1,7 @@
 {
 "companies": {
 "42dot": "other",
+"ABB": "other",
 "AQR Capital Management": "finance",
 "ASML": "other",
 "AXA": "other",
@@ -13,10 +14,12 @@
 "Adobe": "other",
 "AeroVironment": "other",
 "Aerospace Corporation": "other",
+"Aevius Labs": "other",
 "Affirm": "other",
 "AfterQuery": "other",
 "AiDash": "other",
 "Akuna Capital University": "finance",
+"Alexander Group": "other",
 "Allstate": "other",
 "Altice USA": "other",
 "Amazon": "other",
@@ -34,6 +37,7 @@
 "Anthelion Capital": "finance",
 "Aon": "other",
 "Applied Materials": "other",
+"Aptima": "other",
 "Aptiv": "other",
 "Aramco Americas": "other",
 "Arc": "other",
@@ -147,6 +151,7 @@
 "Constellation Energy": "other",
 "Cotiviti": "healthcare",
 "Courier Health": "healthcare",
+"Cowboy Space": "other",
 "Crane Co.": "other",
 "CrowdStrike": "other",
 "Crowe": "other",
@@ -176,6 +181,7 @@
 "EP Wealth Advisors": "finance",
 "EPRI": "other",
 "Echodyne": "other",
+"Eight Sleep": "other",
 "Elevance Health": "healthcare",
 "Elucid": "healthcare",
 "Ema": "other",
@@ -202,6 +208,7 @@
 "Fenwick & West": "other",
 "Figma": "other",
 "Figure": "other",
+"Figure AI": "other",
 "Firework": "other",
 "First Resonance": "other",
 "First Solar": "other",
@@ -235,6 +242,7 @@
 "General Motors": "other",
 "Genius AI": "other",
 "Genius Sports": "other",
+"Global Partners": "other",
 "GlobalFoundries": "other",
 "Globus Medical": "healthcare",
 "Goaly": "other",
@@ -258,6 +266,7 @@
 "Heliux": "other",
 "Heron Power": "other",
 "Hewlett Packard Enterprise": "other",
+"HighTower Advisors": "finance",
 "Highmark Health": "healthcare",
 "Hologic": "healthcare",
 "Horizon3.ai": "other",
@@ -270,6 +279,7 @@
 "ICONIQ Capital": "finance",
 "ID.me": "other",
 "IMC Trading": "finance",
+"Illinois Housing Development Authority": "other",
 "Illumio": "other",
 "Impulse Space": "other",
 "Indie": "other",
@@ -280,11 +290,13 @@
 "Insulet Corporation": "healthcare",
 "Integrate": "other",
 "Intel": "other",
+"Interactive Brokers": "finance",
 "Intercontinental Exchange": "other",
 "International": "other",
 "Intuit": "other",
 "Intuitive": "healthcare",
 "Intuitive Surgical": "healthcare",
+"Invenergy": "other",
 "Itron": "other",
 "JLL": "other",
 "JP Morgan Chase": "finance",
@@ -307,6 +319,7 @@
 "Lawrence Berkeley National Laboratory": "other",
 "Lawrence Livermore National Laboratory (LLNL)": "other",
 "Lazard": "finance",
+"Legence": "other",
 "Legend Biotech": "healthcare",
 "Leidos": "other",
 "Lifeway": "other",
@@ -349,6 +362,7 @@
 "Mill": "other",
 "Milliman": "other",
 "Minitab": "other",
+"Mistral AI": "other",
 "Moderna": "healthcare",
 "Molina Healthcare": "healthcare",
 "Moloco": "other",
@@ -442,6 +456,7 @@
 "Rambus": "other",
 "Red Bull": "other",
 "Redwood Materials": "other",
+"Reframe Systems": "other",
 "Regeneron Pharmaceuticals": "healthcare",
 "Reliable Robotics": "other",
 "Relling": "other",
@@ -533,6 +548,7 @@
 "Talos": "other",
 "Tanium": "other",
 "Tarana Wireless": "other",
+"Target": "other",
 "Tencent": "other",
 "Tenstorrent": "other",
 "TerraPower": "other",
@@ -589,6 +605,7 @@
 "Verkada": "other",
 "Vertex Pharmaceuticals": "healthcare",
 "ViaSat": "other",
+"Viavi Solutions": "other",
 "Vigil Labs": "other",
 "Virtu Financial": "finance",
 "Vital Lyfe": "other",
@@ -842,6 +859,10 @@
 "tier": "B",
 "why": "Product management at an insulin device maker offers medical device industry exposure."
 },
+"s:94646868-eec3-4ebb-96ab-f7d0410181da": {
+"tier": "A",
+"why": "Biotech AI/data science role uses his software and ML background in drug development."
+},
 "s:9582c4ee-4d88-47d4-8b67-db20474e723a": {
 "tier": "A",
 "why": "Software engineering in health-tech directly builds his CS background alongside healthcare exposure."
@@ -949,6 +970,10 @@
 "s:d758e83a-11e4-44be-9758-0accaa82c352": {
 "tier": "A",
 "why": "Software engineering at a life sciences and diagnostics company; fits his CS track."
+},
+"s:dc947ab9-8c33-459e-a9c0-cda0637fb5a5": {
+"tier": "A",
+"why": "Applied clinical AI research combines his CS skills with clinical exposure and medicine interest."
 },
 "s:de7fe0e3-6022-4f95-a291-1b8cc48f3f10": {
 "tier": "A",
@@ -1114,6 +1139,10 @@
 "tier": "A",
 "why": "Data scientist co-op in healthcare builds his analytics skills with clinical-adjacent exposure."
 },
+"z:workday-baxter-baxter-JR-213711": {
+"tier": "B",
+"why": "Process development at a medical device and pharma manufacturer fits his device interest and engineering skills."
+},
 "z:workday-baxter-baxter-JR-214296": {
 "tier": "A",
 "why": "Materials R&D for medical products offers biotech-adjacent research experience in healthcare."
@@ -1122,9 +1151,17 @@
 "tier": "A",
 "why": "Product development engineering for healthcare devices fits his medical devices interest."
 },
+"z:workday-baxter-baxter-JR-214598": {
+"tier": "B",
+"why": "Commercial analytics at a medical products company offers health-industry data work and a bridge to business."
+},
 "z:workday-baxter-baxter-JR-214618": {
 "tier": "A",
 "why": "Data science in a healthcare products company fits his analytics skills and clinical AI interests."
+},
+"z:workday-baxter-baxter-JR-214774": {
+"tier": "B",
+"why": "Surgical marketing role gives health-industry exposure to surgery, his long-term field, though non-clinical."
 },
 "z:workday-biibhr-external-REQ24677": {
 "tier": "A",
