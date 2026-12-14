@@ -142,6 +142,7 @@
 "Commonwealth Fusion Systems": "other",
 "Composio": "other",
 "ConnectPrep": "other",
+"Connelly Partners": "other",
 "Constellation Brands": "other",
 "Constellation Energy": "other",
 "Cotiviti": "healthcare",
@@ -287,6 +288,7 @@
 "Itron": "other",
 "JLL": "other",
 "JP Morgan Chase": "finance",
+"JPMorgan Chase": "finance",
 "Jabil": "other",
 "Jane Street": "finance",
 "Johnson Controls": "other",
@@ -346,6 +348,7 @@
 "Microsoft": "other",
 "Mill": "other",
 "Milliman": "other",
+"Minitab": "other",
 "Moderna": "healthcare",
 "Molina Healthcare": "healthcare",
 "Moloco": "other",
@@ -422,6 +425,7 @@
 "Port Authority NY NJ": "other",
 "Powertown": "other",
 "Pramaana Labs": "other",
+"Preference Model": "other",
 "PricewaterhouseCoopers (PwC)": "other",
 "Proofpoint": "other",
 "PsiQuantum": "other",
@@ -441,6 +445,7 @@
 "Regeneron Pharmaceuticals": "healthcare",
 "Reliable Robotics": "other",
 "Relling": "other",
+"Renesas Electronics": "other",
 "Rescale": "other",
 "Revantage Corporate Services": "other",
 "Revelyst": "other",
@@ -461,6 +466,7 @@
 "Rokt": "other",
 "RosaicLabs": "other",
 "S&P Global": "other",
+"SAIC": "other",
 "SK hynix": "other",
 "SRI International": "other",
 "STV": "other",
@@ -521,6 +527,7 @@
 "Synopsys": "other",
 "Syntax": "other",
 "T-Mobile": "other",
+"TJX": "other",
 "TRC Companies": "other",
 "TTM Technologies": "other",
 "Talos": "other",
@@ -602,6 +609,7 @@
 "William Blair": "finance",
 "Winklevoss Capital": "finance",
 "Withum": "other",
+"Wolverine Trading": "finance",
 "Woolpert": "other",
 "Workstream": "other",
 "World Mechanics": "other",
@@ -1009,6 +1017,14 @@
 "z:oracle-hologic-12957": {
 "tier": "A",
 "why": "Software engineering co-op at a diagnostics company builds his CS track within healthcare."
+},
+"z:phenom-ascension-21472": {
+"tier": "X",
+"why": "Student RN internship requires enrollment in a nursing program and an RN track, so it is not open to him."
+},
+"z:rippling-neurospark-d6274edb-bd4d-4286-baea-faafb196df42": {
+"tier": "X",
+"why": "Developer relations/GTM role with no health or life-sciences focus shown in the listing."
 },
 "z:sr-AbbVie-3743990017189496": {
 "tier": "A",
