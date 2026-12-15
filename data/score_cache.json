@@ -2,6 +2,7 @@
 "companies": {
 "42dot": "other",
 "ABB": "other",
+"AMETEK": "other",
 "AQR Capital Management": "finance",
 "ASML": "other",
 "AXA": "other",
@@ -90,6 +91,8 @@
 "Blue Origin": "other",
 "Blueprint AI (Mental Health)": "healthcare",
 "Bobyard": "other",
+"Booz Allen": "other",
+"Booz Allen Hamilton": "other",
 "Bose": "other",
 "Boston Dynamics": "other",
 "Boston Scientific": "healthcare",
@@ -117,6 +120,7 @@
 "Cantor Fitzgerald": "finance",
 "Capstone Investment Advisors": "finance",
 "CarGurus": "other",
+"Carnival Corporation": "other",
 "Cartesian Systems": "other",
 "Castelion": "other",
 "Category Labs": "other",
@@ -144,11 +148,13 @@
 "Coinbase": "other",
 "Comcast": "other",
 "Commonwealth Fusion Systems": "other",
+"Commonwealth of Massachusetts": "other",
 "Composio": "other",
 "ConnectPrep": "other",
 "Connelly Partners": "other",
 "Constellation Brands": "other",
 "Constellation Energy": "other",
+"Costco": "other",
 "Cotiviti": "healthcare",
 "Courier Health": "healthcare",
 "Cowboy Space": "other",
@@ -158,6 +164,7 @@
 "Crusoe": "other",
 "Crystal Dynamics": "other",
 "Cyvl": "other",
+"DMC Engineering": "other",
 "DP World": "other",
 "DRW": "finance",
 "DTCC": "other",
@@ -217,6 +224,7 @@
 "Flex": "other",
 "Flow Traders": "finance",
 "Fluor": "other",
+"Foot Locker": "other",
 "FormFactor": "other",
 "Formlabs": "other",
 "Forterra": "other",
@@ -284,6 +292,7 @@
 "Impulse Space": "other",
 "Indie": "other",
 "InfiniteQuant": "finance",
+"Infleqtion": "other",
 "Innovaccer": "healthcare",
 "Innovative Defense Technologies": "other",
 "Insulet": "healthcare",
@@ -306,6 +315,7 @@
 "Johnson Controls": "other",
 "Jomboy Media": "other",
 "Jonas Software": "other",
+"Judi Health": "healthcare",
 "K1": "finance",
 "KLA": "other",
 "KLA Corporation": "other",
@@ -314,6 +324,7 @@
 "Kira Learning": "other",
 "Koch Industries": "other",
 "L3Harris Technologies": "other",
+"LLNL": "other",
 "Laminar": "other",
 "Langan Engineering & Environmental Services": "other",
 "Lawrence Berkeley National Laboratory": "other",
@@ -402,6 +413,7 @@
 "Notion": "other",
 "Obsidian Entertainment": "other",
 "Octaura": "other",
+"Olsson": "other",
 "One Robot": "other",
 "OneEthos": "other",
 "OneMain Financial": "finance",
@@ -412,12 +424,14 @@
 "Oscar Health": "healthcare",
 "Overland AI": "other",
 "PDT Partners": "other",
+"PEAK6": "finance",
 "PNC Financial Services": "finance",
 "PTC": "other",
 "Pace": "other",
 "Pacific Defense": "other",
 "Pacific Life": "other",
 "Palantir": "other",
+"Panasonic Holdings": "other",
 "Parabola": "other",
 "Parsons": "other",
 "Parspec": "other",
@@ -507,6 +521,7 @@
 "Shield AI": "other",
 "Shure": "other",
 "Sierra": "other",
+"Silna Health": "healthcare",
 "Simbe Robotics": "other",
 "Simons Foundation": "other",
 "Simpson Strong-Tie": "other",
@@ -524,6 +539,7 @@
 "Springs Window Fashions": "other",
 "Stand Insurance": "other",
 "Stand Together": "other",
+"Stantec": "other",
 "Staples": "other",
 "Starfish Space": "other",
 "State Street": "finance",
@@ -543,8 +559,10 @@
 "Syntax": "other",
 "T-Mobile": "other",
 "TJX": "other",
+"TP-ICAP": "finance",
 "TRC Companies": "other",
 "TTM Technologies": "other",
+"Tahoe Therapeutics": "healthcare",
 "Talos": "other",
 "Tanium": "other",
 "Tarana Wireless": "other",
@@ -562,6 +580,7 @@
 "The Federal Reserve System": "finance",
 "The New School": "other",
 "The Opus Group": "other",
+"The State Bar of California": "other",
 "The Tech Interactive": "other",
 "The Travelers Companies": "other",
 "The Voleon Group": "finance",
@@ -572,6 +591,7 @@
 "TikTok": "other",
 "Tinder": "other",
 "Together AI": "other",
+"Toll Brothers": "other",
 "Tonic": "other",
 "Tower Research Capital": "finance",
 "Toyota Research Institute": "other",
@@ -628,6 +648,7 @@
 "Withum": "other",
 "Wolverine Trading": "finance",
 "Woolpert": "other",
+"Workday": "other",
 "Workstream": "other",
 "World Mechanics": "other",
 "WorldEngine AI": "other",
@@ -636,12 +657,14 @@
 "XPENG Motors": "other",
 "Xantium": "other",
 "Xona Space Systems": "other",
+"Xscape Photonics": "other",
 "ZOLL Medical": "healthcare",
 "Zebra": "other",
 "Zebra Technologies": "other",
 "Zipline": "other",
 "Zoetis Services": "healthcare",
 "Zoox": "other",
+"Zurich Insurance": "other",
 "Zurn Elkay Water Solutions": "other",
 "Zynga": "other",
 "iCapital Network": "finance",
@@ -691,6 +714,10 @@
 "tier": "A",
 "why": "Software engineering at a healthcare company builds CS skills alongside health-industry exposure."
 },
+"s:28513af6-5987-42f8-b9bc-ca4272f6e5e6": {
+"tier": "A",
+"why": "Drug development pharmacology research matches his biotech interest and premed clinical-science background."
+},
 "s:28655a91-0db5-42b5-8be7-06e5f1b189cd": {
 "tier": "A",
 "why": "Technology analysis within a health system; software work in healthcare delivery."
@@ -718,6 +745,10 @@
 "s:34c3e163-4f55-4740-b4d7-42f6d824a310": {
 "tier": "A",
 "why": "Data science at a medical products company; applies his analytics and coding skills to health."
+},
+"s:35a690dd-9ebe-4e5f-9d90-01d57d7d17fd": {
+"tier": "B",
+"why": "Medical-products company analytics role suits his data skills and health-industry interest."
 },
 "s:387fa771-46e8-46ba-9b66-984588f751d3": {
 "tier": "A",
@@ -811,6 +842,10 @@
 "tier": "A",
 "why": "Mental health product engineering pairs AI and software skills with clinical care delivery."
 },
+"s:5e81a85a-92fb-4a58-8c19-201f3218a793": {
+"tier": "A",
+"why": "AI solutions work in healthcare builds his software background and health-tech interests directly."
+},
 "s:60be7de4-e01f-4279-9e3b-cbba3d97c638": {
 "tier": "A",
 "why": "Product engineering in health-tech pairs his software strengths with healthcare domain exposure."
@@ -851,6 +886,10 @@
 "tier": "X",
 "why": ""
 },
+"s:87e38f04-df38-4ddd-85d6-829828cda7fa": {
+"tier": "A",
+"why": "Applied AI engineering at a health company fits his AI tools experience and health-tech goals."
+},
 "s:8d56b883-ad20-4375-bb8e-bc6f1460e609": {
 "tier": "X",
 "why": ""
@@ -866,6 +905,10 @@
 "s:9582c4ee-4d88-47d4-8b67-db20474e723a": {
 "tier": "A",
 "why": "Software engineering in health-tech directly builds his CS background alongside healthcare exposure."
+},
+"s:967005eb-f830-4e31-9967-34d42c0c806e": {
+"tier": "A",
+"why": "Machine learning research in biology combines his CS strengths with computational biology interests."
 },
 "s:97313dbe-1dd3-42dd-9223-022a2318d726": {
 "tier": "A",
@@ -1047,6 +1090,10 @@
 "tier": "X",
 "why": "Student RN internship requires enrollment in a nursing program and an RN track, so it is not open to him."
 },
+"z:radancy-sanofi-47797101760": {
+"tier": "A",
+"why": "Medical evidence generation exposes him to clinical research and real-world drug outcomes."
+},
 "z:rippling-neurospark-d6274edb-bd4d-4286-baea-faafb196df42": {
 "tier": "X",
 "why": "Developer relations/GTM role with no health or life-sciences focus shown in the listing."
@@ -1066,6 +1113,10 @@
 "z:sr-AbbVie-3743990017350567": {
 "tier": "A",
 "why": "Preclinical safety pharmacology research builds biomedical research and drug safety experience."
+},
+"z:sr-AbbVie-3743990017461776": {
+"tier": "A",
+"why": "Drug-device combination product lab work bridges medical device and pharmaceutical research interests."
 },
 "z:sr-Intuitive-744000164381059": {
 "tier": "A",
@@ -1094,6 +1145,10 @@
 "z:sr-Intuitive-744000166040699": {
 "tier": "B",
 "why": "Medical device engineering at a surgical-access foundation; global health exposure, though hardware-focused."
+},
+"z:sr-llnl-3743990017440616": {
+"tier": "A",
+"why": "Undergraduate biosciences research at a national lab builds genomics and biotech research experience."
 },
 "z:workable-innovaccer-analytics-6397F9D7BF": {
 "tier": "B",
@@ -1203,6 +1258,18 @@
 "tier": "A",
 "why": "Single-cell and bulk transcriptomics work directly extends his genetics and computational biology research."
 },
+"z:workday-bristolmyerssquibb-bms-R1609598": {
+"tier": "A",
+"why": "Lab-based biologics reagent science offers hands-on biotech research experience for a premed student."
+},
+"z:workday-bristolmyerssquibb-bms-R1609599": {
+"tier": "B",
+"why": "Pharma operational excellence co-op offers health-industry operations exposure and process experience."
+},
+"z:workday-bristolmyerssquibb-bms-R1609601": {
+"tier": "B",
+"why": "Pharma STEM co-op gives industry exposure, though the specific role is unclear."
+},
 "z:workday-cvshealth-cvs-health-careers-R1110959": {
 "tier": "B",
 "why": "Healthcare analytics consulting at CVS Health builds data skills with health-industry exposure."
@@ -1254,6 +1321,10 @@
 "z:workday-msd-searchjobs-R430680": {
 "tier": "B",
 "why": "Legal transactions at a major pharma company; healthcare industry exposure, though not technical or clinical."
+},
+"z:workday-philips-jobs-and-careers-590830": {
+"tier": "A",
+"why": "Medical device R&D product development aligns with his medical devices interest and engineering skills."
 },
 "z:workday-philips-jobs-and-careers-596983": {
 "tier": "A",
