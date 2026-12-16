@@ -19,6 +19,8 @@
 "Affirm": "other",
 "AfterQuery": "other",
 "AiDash": "other",
+"Air Space Intelligence": "other",
+"Akamai Technologies": "other",
 "Akuna Capital University": "finance",
 "Alexander Group": "other",
 "Allstate": "other",
@@ -33,6 +35,7 @@
 "Analog Devices": "other",
 "Ancestry": "other",
 "Anduril": "other",
+"Angi": "other",
 "Antares": "other",
 "Antares Nuclear": "other",
 "Anthelion Capital": "finance",
@@ -43,6 +46,7 @@
 "Aramco Americas": "other",
 "Arc": "other",
 "Arcesium": "other",
+"Arch Capital Group": "other",
 "Ardian": "finance",
 "Ardurra": "other",
 "Armadin": "other",
@@ -98,6 +102,7 @@
 "Boston Scientific": "healthcare",
 "Brevan Howard": "finance",
 "Bridge Neurotech": "healthcare",
+"Bright Machines": "other",
 "Bristol Myers Squibb": "healthcare",
 "Build AI": "other",
 "Businessolver": "other",
@@ -146,6 +151,7 @@
 "Coherent Corp": "other",
 "Cohesity": "other",
 "Coinbase": "other",
+"Collaborative Robotics": "other",
 "Comcast": "other",
 "Commonwealth Fusion Systems": "other",
 "Commonwealth of Massachusetts": "other",
@@ -154,6 +160,7 @@
 "Connelly Partners": "other",
 "Constellation Brands": "other",
 "Constellation Energy": "other",
+"Corcept Therapeutics": "healthcare",
 "Costco": "other",
 "Cotiviti": "healthcare",
 "Courier Health": "healthcare",
@@ -193,6 +200,7 @@
 "Elucid": "healthcare",
 "Ema": "other",
 "Emerson Collective": "other",
+"Empire State Realty Trust": "other",
 "Encore": "other",
 "Energy Solutions": "other",
 "Engramme": "healthcare",
@@ -211,6 +219,7 @@
 "FHLBank Chicago": "finance",
 "FSH Technologies": "other",
 "Fab2": "other",
+"FactSet": "other",
 "Fanatics": "other",
 "Fenwick & West": "other",
 "Figma": "other",
@@ -312,6 +321,7 @@
 "JPMorgan Chase": "finance",
 "Jabil": "other",
 "Jane Street": "finance",
+"Johnson & Johnson": "healthcare",
 "Johnson Controls": "other",
 "Jomboy Media": "other",
 "Jonas Software": "other",
@@ -381,6 +391,7 @@
 "Monolithic Power Systems": "other",
 "Montgomery Investment Technology, Inc.": "finance",
 "Moog": "other",
+"Morgan Stanley": "finance",
 "Morph Labs": "other",
 "Moss": "other",
 "Motorola": "other",
@@ -392,6 +403,7 @@
 "NASA Jet Propulsion Laboratory": "other",
 "NBCUniversal": "other",
 "NVIDIA": "other",
+"Neptune Medical": "healthcare",
 "Nestle": "other",
 "Netflix": "other",
 "Netic": "other",
@@ -430,9 +442,11 @@
 "Pace": "other",
 "Pacific Defense": "other",
 "Pacific Life": "other",
+"Pacific Northwest National Laboratory": "other",
 "Palantir": "other",
 "Panasonic Holdings": "other",
 "Parabola": "other",
+"ParetoHealth": "healthcare",
 "Parsons": "other",
 "Parspec": "other",
 "Peak Energy": "other",
@@ -494,6 +508,7 @@
 "Rockwell Automation": "other",
 "Rokt": "other",
 "RosaicLabs": "other",
+"Rubrik": "other",
 "S&P Global": "other",
 "SAIC": "other",
 "SK hynix": "other",
@@ -686,6 +701,10 @@
 "tier": "A",
 "why": "Lab automation at a life sciences company builds biotech research and engineering skills."
 },
+"s:11963397-1e9e-4870-a941-12843089ea51": {
+"tier": "B",
+"why": "Technical product role at a health insurer blends his software skills with healthcare operations."
+},
 "s:1497c112-6957-44c5-8912-4b7a454cc4ff": {
 "tier": "A",
 "why": "Generative and agentic AI work in healthcare analytics builds his CS and clinical AI interests."
@@ -693,6 +712,10 @@
 "s:14dbefc9-5e7e-42f5-b526-0e0349f60cab": {
 "tier": "A",
 "why": "Software integration at a life sciences company; builds CS skills in a biomedical setting."
+},
+"s:150a2f8b-ff3c-4b5e-b0e9-62ac7286a822": {
+"tier": "B",
+"why": "Health-tech product management builds his software background alongside healthcare industry exposure."
 },
 "s:15263e7f-505d-493b-9a92-35719d51ed83": {
 "tier": "A",
@@ -878,6 +901,10 @@
 "tier": "A",
 "why": "Health data platform engineering aligns with his genomics interest and software background."
 },
+"s:79f212dc-1c24-4d04-95fa-4d3b0daf622d": {
+"tier": "A",
+"why": "Embedded vision engineering for a medical device company builds his CS skills in healthcare."
+},
 "s:81b53a9d-31ff-4481-83c9-87505d06dbab": {
 "tier": "B",
 "why": "Finance role at a biotech company; business exposure bridging to his fintech interest."
@@ -885,6 +912,10 @@
 "s:8222e01c-7618-4e8d-973d-f654d0f32a2b": {
 "tier": "X",
 "why": ""
+},
+"s:8297e0c6-6043-4aec-9bde-190b6d01bcae": {
+"tier": "A",
+"why": "AI work in pharma patient safety fits his clinical AI and software interests."
 },
 "s:87e38f04-df38-4ddd-85d6-829828cda7fa": {
 "tier": "A",
@@ -945,6 +976,10 @@
 "s:a628d336-09fd-45c3-bd3c-fcfe8c92c533": {
 "tier": "A",
 "why": "Life sciences software engineering combines his coding strength with biotech research workflows."
+},
+"s:a89f9547-cc00-46e5-8834-dc05a3cd9ac1": {
+"tier": "A",
+"why": "Pharma data science and engineering combines his math, CS, and healthcare interests."
 },
 "s:ad26bc9a-163b-4cd2-9ac6-a5417323f472": {
 "tier": "X",
@@ -1050,6 +1085,10 @@
 "tier": "B",
 "why": "Product management at a health system offers healthcare business and policy exposure."
 },
+"s:f8dc5a19-9c32-4768-9a86-d7cea315203c": {
+"tier": "A",
+"why": "Software engineering for surgical robotics manufacturing connects coding with his surgical career goal."
+},
 "s:f963f57a-5df8-4da3-90d0-1a86719839bb": {
 "tier": "A",
 "why": "Test engineering for medical devices; matches his software testing background and medical device interest."
@@ -1146,6 +1185,10 @@
 "tier": "B",
 "why": "Medical device engineering at a surgical-access foundation; global health exposure, though hardware-focused."
 },
+"z:sr-Intuitive-744000167342199": {
+"tier": "A",
+"why": "Software engineering for surgical robotics manufacturing connects coding with his surgical career goal."
+},
 "z:sr-llnl-3743990017440616": {
 "tier": "A",
 "why": "Undergraduate biosciences research at a national lab builds genomics and biotech research experience."
@@ -1190,6 +1233,10 @@
 "tier": "B",
 "why": "Pharma customer engagement role offers healthcare business exposure relevant to his fintech bridge interests."
 },
+"z:workday-astrazeneca-careers-R-266653": {
+"tier": "A",
+"why": "Lab operations in biopharma gives wet-lab and research exposure aligned with his genetics work."
+},
 "z:workday-baxter-baxter-JR-207560": {
 "tier": "A",
 "why": "Data scientist co-op in healthcare builds his analytics skills with clinical-adjacent exposure."
@@ -1217,6 +1264,14 @@
 "z:workday-baxter-baxter-JR-214774": {
 "tier": "B",
 "why": "Surgical marketing role gives health-industry exposure to surgery, his long-term field, though non-clinical."
+},
+"z:workday-baxter-baxter-JR-215117": {
+"tier": "A",
+"why": "R&D internship at a medical products company fits his health-tech and medical device interests."
+},
+"z:workday-baxter-baxter-JR-215205": {
+"tier": "A",
+"why": "Surgical R&D internship offers medical device innovation exposure aligned with his surgery goal."
 },
 "z:workday-biibhr-external-REQ24677": {
 "tier": "A",
@@ -1306,6 +1361,10 @@
 "tier": "B",
 "why": "Medtech procurement role gives operations exposure in a health company."
 },
+"z:workday-jj-jj-R-099226": {
+"tier": "B",
+"why": "Production engineering at a medtech or pharma manufacturer offers healthcare industry operations exposure."
+},
 "z:workday-modernatx-m-tx-R20391": {
 "tier": "A",
 "why": "Technical development at an mRNA biotech aligns with his genetics lab research and biotech interests."
@@ -1313,6 +1372,10 @@
 "z:workday-msd-searchjobs-R412399": {
 "tier": "A",
 "why": "Quantitative pharmacology modeling combines his math and CS skills with drug development."
+},
+"z:workday-msd-searchjobs-R426937": {
+"tier": "A",
+"why": "Oncology outcomes research co-op offers clinical research and health data analysis experience."
 },
 "z:workday-msd-searchjobs-R430097": {
 "tier": "A",
