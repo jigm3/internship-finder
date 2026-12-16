@@ -23,6 +23,7 @@
 "Akamai Technologies": "other",
 "Akuna Capital University": "finance",
 "Alexander Group": "other",
+"Alexion": "healthcare",
 "Allstate": "other",
 "Altice USA": "other",
 "Amazon": "other",
@@ -32,6 +33,7 @@
 "Amgen": "healthcare",
 "Amperity": "other",
 "Amplify": "other",
+"Amtrak": "other",
 "Analog Devices": "other",
 "Ancestry": "other",
 "Anduril": "other",
@@ -75,6 +77,7 @@
 "BNY": "finance",
 "Badger Meter": "other",
 "Bank of Montreal": "finance",
+"Barracuda Networks": "other",
 "Barry's": "other",
 "Base Power": "other",
 "Basecamp Research": "healthcare",
@@ -125,6 +128,7 @@
 "Cantor Fitzgerald": "finance",
 "Capstone Investment Advisors": "finance",
 "CarGurus": "other",
+"CareSource": "healthcare",
 "Carnival Corporation": "other",
 "Cartesian Systems": "other",
 "Castelion": "other",
@@ -133,6 +137,7 @@
 "Cboe": "finance",
 "Cell Signaling Technology": "healthcare",
 "Celonis": "other",
+"Cencora": "healthcare",
 "Cerebras": "other",
 "Cerebras Systems": "other",
 "Certa": "other",
@@ -207,6 +212,7 @@
 "Enova": "finance",
 "Entegris": "other",
 "Environmental Defense Fund": "other",
+"Equinix": "other",
 "Eridu AI": "other",
 "Ernst & Young": "other",
 "Esri": "other",
@@ -276,6 +282,7 @@
 "HPE (University)": "other",
 "HPR (Hyannis Port Research)": "healthcare",
 "HRL Laboratories": "other",
+"HUD": "other",
 "Hadrian": "other",
 "Happyrobot": "other",
 "Harbinger Motors": "other",
@@ -308,6 +315,7 @@
 "Insulet Corporation": "healthcare",
 "Integrate": "other",
 "Intel": "other",
+"InterDigital": "other",
 "Interactive Brokers": "finance",
 "Intercontinental Exchange": "other",
 "International": "other",
@@ -330,6 +338,7 @@
 "KLA": "other",
 "KLA Corporation": "other",
 "Kensho": "other",
+"Keyfactor": "other",
 "Keysight Technologies": "other",
 "Kira Learning": "other",
 "Koch Industries": "other",
@@ -454,6 +463,7 @@
 "Perpay": "other",
 "Philadelphia Gas Works": "other",
 "Philips": "healthcare",
+"Philo Labs": "other",
 "Phoebe": "healthcare",
 "Physical Intelligence": "other",
 "Pika": "other",
@@ -510,6 +520,7 @@
 "RosaicLabs": "other",
 "Rubrik": "other",
 "S&P Global": "other",
+"SAAZ Micro": "other",
 "SAIC": "other",
 "SK hynix": "other",
 "SRI International": "other",
@@ -566,6 +577,7 @@
 "Subtotal": "other",
 "Sun Life": "finance",
 "Sunday Robotics": "other",
+"Superhuman": "other",
 "Susquehanna International Group": "finance",
 "Susquehanna International Group (SIG)": "finance",
 "Symbotic": "other",
@@ -599,6 +611,7 @@
 "The Tech Interactive": "other",
 "The Travelers Companies": "other",
 "The Voleon Group": "finance",
+"The Wonderful Company": "other",
 "Thea Energy": "other",
 "Thermo Fisher Scientific": "healthcare",
 "Thornton Tomasetti": "other",
@@ -627,6 +640,7 @@
 "US Foods": "other",
 "Uber": "other",
 "Uline": "other",
+"Ulteig": "other",
 "Underwriters Laboratories": "other",
 "Universal Health Services": "healthcare",
 "University Corporation for Atmospheric Research": "other",
@@ -689,6 +703,10 @@
 "onsemi": "other"
 },
 "listings": {
+"s:048f06f7-cfb7-4d36-a4ed-f717dd172112": {
+"tier": "B",
+"why": "Health and wellness data analytics, though at a food company, touches his health-data interests."
+},
 "s:0608b7e5-7ebb-48ff-84fb-1f261025e8f3": {
 "tier": "A",
 "why": "Product engineering at a health insurer; software work in healthcare fits his CS track."
@@ -728,6 +746,10 @@
 "s:1cf44b0c-c143-4947-bd84-fbd79815e2a0": {
 "tier": "A",
 "why": "AI for biology fellowship; machine learning applied to biological data and research."
+},
+"s:1f1dd372-48ef-4a26-81ce-775ea1a89a99": {
+"tier": "A",
+"why": "Statistical programming for clinical trial data combines his math, coding, and biotech interests."
 },
 "s:21435415-ed4c-40c2-9b2f-16516ed2a96b": {
 "tier": "B",
@@ -901,6 +923,10 @@
 "tier": "A",
 "why": "Health data platform engineering aligns with his genomics interest and software background."
 },
+"s:77e6d126-6390-4314-bfaf-1b5bbba76a0e": {
+"tier": "A",
+"why": "AI applied to healthcare operations matches his AI tooling and clinical AI interests."
+},
 "s:79f212dc-1c24-4d04-95fa-4d3b0daf622d": {
 "tier": "A",
 "why": "Embedded vision engineering for a medical device company builds his CS skills in healthcare."
@@ -1024,6 +1050,10 @@
 "s:c4157ca6-6683-4211-a89c-4017ce63e8bf": {
 "tier": "A",
 "why": "Software engineering at a hospital operator; builds his software skills in clinical settings."
+},
+"s:c984c8b9-20d3-4bcf-903a-d67c3ef4e1cf": {
+"tier": "A",
+"why": "Software development inside a healthcare and pharma company builds on his SWE background."
 },
 "s:c9b6e057-a2e6-4569-82c2-9e595b27ae5b": {
 "tier": "A",
@@ -1157,6 +1187,10 @@
 "tier": "A",
 "why": "Drug-device combination product lab work bridges medical device and pharmaceutical research interests."
 },
+"z:sr-AbbVie-3743990017490836": {
+"tier": "A",
+"why": "Biologics analytical R&D offers hands-on lab research in therapeutics development."
+},
 "z:sr-Intuitive-744000164381059": {
 "tier": "A",
 "why": "AI/ML work in surgical robotics combines his CS strengths with his surgical career goal."
@@ -1204,6 +1238,10 @@
 "z:workday-amgen-careers-R-262018": {
 "tier": "B",
 "why": "Biosimilar program management offers biotech operations exposure and cross-functional business experience."
+},
+"z:workday-amgen-careers-R-263541": {
+"tier": "X",
+"why": "Workplace environment, health, and safety role; also a graduate co-op."
 },
 "z:workday-amgen-careers-R-263805": {
 "tier": "B",
@@ -1325,6 +1363,10 @@
 "tier": "B",
 "why": "Pharma STEM co-op gives industry exposure, though the specific role is unclear."
 },
+"z:workday-bristolmyerssquibb-bms-R1609654": {
+"tier": "A",
+"why": "Immunology discovery biology lab work fits his genetics and cancer research experience."
+},
 "z:workday-cvshealth-cvs-health-careers-R1110959": {
 "tier": "B",
 "why": "Healthcare analytics consulting at CVS Health builds data skills with health-industry exposure."
@@ -1373,6 +1415,10 @@
 "tier": "A",
 "why": "Quantitative pharmacology modeling combines his math and CS skills with drug development."
 },
+"z:workday-msd-searchjobs-R413092": {
+"tier": "B",
+"why": "Medical affairs program offers pharma exposure to clinical evidence and medical strategy."
+},
 "z:workday-msd-searchjobs-R426937": {
 "tier": "A",
 "why": "Oncology outcomes research co-op offers clinical research and health data analysis experience."
@@ -1400,6 +1446,18 @@
 "z:workday-vrtx-vertex-careers-REQ-31404": {
 "tier": "A",
 "why": "Pharmacometrics in clinical pharmacology pairs quantitative skills with drug development and clinical research."
+},
+"z:workday-vrtx-vertex-careers-REQ-32000": {
+"tier": "A",
+"why": "Medicinal chemistry internship offers drug discovery research relevant to his biomedical path."
+},
+"z:workday-vrtx-vertex-careers-REQ-32001": {
+"tier": "A",
+"why": "Chemical biology research in drug discovery aligns with his premed and research interests."
+},
+"z:workday-vrtx-vertex-careers-REQ-32002": {
+"tier": "A",
+"why": "Structural characterization research bridges his math and science skills with therapeutics work."
 }
 }
 }
