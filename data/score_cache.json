@@ -418,6 +418,7 @@
 "NVIDIA": "other",
 "Neptune Medical": "healthcare",
 "Nestle": "other",
+"NetApp": "other",
 "Netflix": "other",
 "Netic": "other",
 "Neuralink": "healthcare",
@@ -452,6 +453,7 @@
 "PEAK6": "finance",
 "PNC Financial Services": "finance",
 "PTC": "other",
+"Paccar": "other",
 "Pace": "other",
 "Pacific Defense": "other",
 "Pacific Life": "other",
@@ -491,6 +493,7 @@
 "Pylon": "other",
 "QuEra Computing": "other",
 "Quadrillion": "other",
+"Qualcomm": "other",
 "Qumulo": "other",
 "RAVE Aerospace": "other",
 "ROCKWOOL Group": "other",
@@ -610,6 +613,7 @@
 "The Design Rules Company": "other",
 "The Federal Reserve System": "finance",
 "The New School": "other",
+"The New York Times": "other",
 "The Opus Group": "other",
 "The State Bar of California": "other",
 "The Tech Interactive": "other",
@@ -1251,6 +1255,10 @@
 "tier": "X",
 "why": "Workplace environment, health, and safety role; also a graduate co-op."
 },
+"z:workday-amgen-careers-R-263617": {
+"tier": "A",
+"why": "Automation work in pharma regulatory science applies his software skills within life sciences and drug development."
+},
 "z:workday-amgen-careers-R-263805": {
 "tier": "B",
 "why": "Global health and impact internship matches his global health interest and language-access focus."
@@ -1414,6 +1422,10 @@
 "z:workday-jj-jj-R-099226": {
 "tier": "B",
 "why": "Production engineering at a medtech or pharma manufacturer offers healthcare industry operations exposure."
+},
+"z:workday-modernatx-m-tx-R20129": {
+"tier": "A",
+"why": "mRNA design engineering in biotech blends his computing skills with molecular and genetics research interests."
 },
 "z:workday-modernatx-m-tx-R20391": {
 "tier": "A",
