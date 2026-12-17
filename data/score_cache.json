@@ -2,6 +2,7 @@
 "companies": {
 "42dot": "other",
 "ABB": "other",
+"AMCA": "other",
 "AMETEK": "other",
 "AQR Capital Management": "finance",
 "ASML": "other",
@@ -42,6 +43,7 @@
 "Antares Nuclear": "other",
 "Anthelion Capital": "finance",
 "Aon": "other",
+"Apple": "other",
 "Applied Materials": "other",
 "Aptima": "other",
 "Aptiv": "other",
@@ -213,6 +215,7 @@
 "Entegris": "other",
 "Environmental Defense Fund": "other",
 "Equinix": "other",
+"Equitable Holdings": "finance",
 "Eridu AI": "other",
 "Ernst & Young": "other",
 "Esri": "other",
@@ -284,6 +287,7 @@
 "HRL Laboratories": "other",
 "HUD": "other",
 "Hadrian": "other",
+"Handshake": "other",
 "Happyrobot": "other",
 "Harbinger Motors": "other",
 "Healthpeak Properties": "other",
@@ -991,6 +995,10 @@
 "tier": "A",
 "why": "Life sciences cloud software engineering builds his CS skills in pharma and clinical data."
 },
+"s:a0bdfddc-2a81-40ef-8447-c934606b4bce": {
+"tier": "A",
+"why": "Healthcare data engineering combines his software skills with health-sector data work."
+},
 "s:a108ad1b-5f10-4f6c-ae91-95ca1c4d865e": {
 "tier": "A",
 "why": "Backend health-tech engineering leverages his systems experience from the stock exchange internship."
@@ -1430,6 +1438,14 @@
 "z:workday-msd-searchjobs-R430680": {
 "tier": "B",
 "why": "Legal transactions at a major pharma company; healthcare industry exposure, though not technical or clinical."
+},
+"z:workday-msd-searchjobs-R431524": {
+"tier": "X",
+"why": ""
+},
+"z:workday-msd-searchjobs-R431528": {
+"tier": "X",
+"why": ""
 },
 "z:workday-philips-jobs-and-careers-590830": {
 "tier": "A",
