@@ -86,6 +86,7 @@
 "Basis Research Institute": "other",
 "Bask Health": "healthcare",
 "Baxter International": "healthcare",
+"Becton Dickinson": "healthcare",
 "Bedrock Robotics": "other",
 "Benchling": "healthcare",
 "BioMarin": "healthcare",
@@ -278,6 +279,7 @@
 "Gritt": "other",
 "Groma": "other",
 "HCSC": "healthcare",
+"HNTB": "other",
 "HP IQ": "other",
 "HP Inc": "other",
 "HP Inc.": "other",
@@ -428,6 +430,7 @@
 "Nex": "other",
 "NextToken": "other",
 "Nikkiso": "other",
+"NinjaHoldings": "other",
 "Nintendo": "other",
 "Nissan": "other",
 "Nissan Global": "other",
@@ -775,6 +778,10 @@
 "tier": "A",
 "why": "Technology analysis within a health system; software work in healthcare delivery."
 },
+"s:2dac3902-ab3f-4775-960e-cc8997e15bc2": {
+"tier": "A",
+"why": "Software engineering for surgical robotics combines his SWE experience with his surgery career goal."
+},
 "s:2f789670-e408-4083-8c56-78c3954a15f2": {
 "tier": "A",
 "why": "Applied AI for healthcare; combines his AI tooling experience with clinical focus."
@@ -1107,6 +1114,10 @@
 "tier": "A",
 "why": "Engineering role at a health-tech company builds software skills in a healthcare setting."
 },
+"s:ef9b6fb5-d879-4284-8f7a-e3bdc6e94b37": {
+"tier": "A",
+"why": "Biotech mRNA design blends computational engineering with molecular biology, matching his genetics research and CS skills."
+},
 "s:f3a25bd1-c74d-4b78-9c39-1b62e82ce6d1": {
 "tier": "B",
 "why": "Merchant-side health product role provides healthcare marketplace exposure and product experience."
@@ -1143,6 +1154,10 @@
 "tier": "A",
 "why": "AI for drug discovery combines his computational skills with genomics and pharma research."
 },
+"z:eightfold-bostonscientific-563602813568250": {
+"tier": "A",
+"why": "Medical device software test automation directly uses his test automation experience in a health setting."
+},
 "z:eightfold-bostonscientific-563602814004417": {
 "tier": "B",
 "why": "Commercial strategy in medtech offers health-industry business exposure and a bridge to health-tech."
@@ -1150,6 +1165,10 @@
 "z:greenhouse-biohub-8400682": {
 "tier": "X",
 "why": "Research Scientist internships usually require current PhD enrollment, so likely not open to undergraduates."
+},
+"z:oracle-atlantic-health-34824": {
+"tier": "A",
+"why": "Sports medicine internship at a health system offers direct clinical exposure toward his surgery goal."
 },
 "z:oracle-atlantic-health-35126": {
 "tier": "A",
@@ -1235,6 +1254,10 @@
 "tier": "A",
 "why": "Software engineering for surgical robotics manufacturing connects coding with his surgical career goal."
 },
+"z:sr-Intuitive-744000167741019": {
+"tier": "B",
+"why": "Medical device biological safety and sterilization work supports patient safety with a regulatory and quality focus."
+},
 "z:sr-llnl-3743990017440616": {
 "tier": "A",
 "why": "Undergraduate biosciences research at a national lab builds genomics and biotech research experience."
@@ -1262,6 +1285,10 @@
 "z:workday-amgen-careers-R-263805": {
 "tier": "B",
 "why": "Global health and impact internship matches his global health interest and language-access focus."
+},
+"z:workday-amgen-careers-R-264802": {
+"tier": "A",
+"why": "Biotech engineering co-op aligns with his science background and interest in pharma and biologics."
 },
 "z:workday-astrazeneca-careers-R-266226": {
 "tier": "B",
@@ -1327,6 +1354,10 @@
 "tier": "A",
 "why": "Surgical R&D internship offers medical device innovation exposure aligned with his surgery goal."
 },
+"z:workday-bdx-external-career-site-usa-R-562490": {
+"tier": "B",
+"why": "Medical device R&D project management offers health-industry operations exposure, though not hands-on research."
+},
 "z:workday-biibhr-external-REQ24677": {
 "tier": "A",
 "why": "Biostatistics in biotech combines his math skills with clinical trial data work."
@@ -1382,6 +1413,10 @@
 "z:workday-bristolmyerssquibb-bms-R1609654": {
 "tier": "A",
 "why": "Immunology discovery biology lab work fits his genetics and cancer research experience."
+},
+"z:workday-bristolmyerssquibb-bms-R1609713": {
+"tier": "A",
+"why": "RNA biology research in industry builds on his genetics lab work and premed-science foundation."
 },
 "z:workday-cvshealth-cvs-health-careers-R1110959": {
 "tier": "B",
@@ -1471,9 +1506,21 @@
 "tier": "B",
 "why": "Rotational finance program at a life sciences company; corporate finance with biotech exposure."
 },
+"z:workday-vrtx-vertex-careers-REQ-31401": {
+"tier": "B",
+"why": "Biotech revenue accounting gives healthcare-industry business exposure that bridges toward his fintech interest."
+},
 "z:workday-vrtx-vertex-careers-REQ-31404": {
 "tier": "A",
 "why": "Pharmacometrics in clinical pharmacology pairs quantitative skills with drug development and clinical research."
+},
+"z:workday-vrtx-vertex-careers-REQ-31410": {
+"tier": "A",
+"why": "Statistical programming for clinical trials combines his math and coding skills with drug development."
+},
+"z:workday-vrtx-vertex-careers-REQ-31417": {
+"tier": "A",
+"why": "Clinical data management supports trials, fitting his clinical research interest and health-data work."
 },
 "z:workday-vrtx-vertex-careers-REQ-32000": {
 "tier": "A",
