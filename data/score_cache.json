@@ -110,6 +110,7 @@
 "Bridge Neurotech": "healthcare",
 "Bright Machines": "other",
 "Bristol Myers Squibb": "healthcare",
+"Brown & Brown Insurance": "other",
 "Build AI": "other",
 "Businessolver": "other",
 "ByteDance": "other",
@@ -169,6 +170,7 @@
 "Constellation Brands": "other",
 "Constellation Energy": "other",
 "Corcept Therapeutics": "healthcare",
+"Corsair": "other",
 "Costco": "other",
 "Cotiviti": "healthcare",
 "Courier Health": "healthcare",
@@ -489,6 +491,8 @@
 "Preference Model": "other",
 "PricewaterhouseCoopers (PwC)": "other",
 "Proofpoint": "other",
+"Prophet": "other",
+"Prosper Global": "other",
 "PsiQuantum": "other",
 "Publicis Groupe": "other",
 "Punchcut": "finance",
@@ -520,6 +524,7 @@
 "Rivian": "other",
 "Rivian and Volkswagen Group Technologies": "other",
 "Robinhood": "finance",
+"Roblox": "other",
 "RoboForce": "other",
 "Roche": "healthcare",
 "Rochester Regional Health": "healthcare",
@@ -632,6 +637,7 @@
 "Together AI": "other",
 "Toll Brothers": "other",
 "Tonic": "other",
+"Toshiba America Electronic Components": "other",
 "Tower Research Capital": "finance",
 "Toyota Research Institute": "other",
 "Trace Labs": "other",
@@ -657,6 +663,7 @@
 "University Corporation for Atmospheric Research": "other",
 "University of Phoenix": "other",
 "UntilLabs": "other",
+"Vanderlande Industries": "other",
 "Vanguard": "finance",
 "Varda Space": "other",
 "Veeam Software": "other",
@@ -1153,6 +1160,14 @@
 "s:fffb6316-7e52-49fb-a4d3-871c62db7ace": {
 "tier": "A",
 "why": "AI for drug discovery combines his computational skills with genomics and pharma research."
+},
+"z:35335": {
+"tier": "B",
+"why": "Health system operations analytics gives healthcare data exposure alongside his clinical and premed interests."
+},
+"z:Intern---R-D-Project-Management_JR-214290-1": {
+"tier": "A",
+"why": "Medical device R&D exposure aligns with his medical devices interest and clinical product pipeline."
 },
 "z:eightfold-bostonscientific-563602813568250": {
 "tier": "A",
