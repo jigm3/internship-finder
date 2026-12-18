@@ -57,6 +57,7 @@
 "Arrowstreet Capital": "finance",
 "Artefact": "other",
 "Arthur J. Gallagher & Co.": "other",
+"Arup": "other",
 "Ascension": "healthcare",
 "AspenTech": "other",
 "Assurant": "other",
@@ -773,6 +774,10 @@
 "tier": "B",
 "why": "Product operations in health-tech gives healthcare industry operations exposure and process insight."
 },
+"s:21dfa584-5eda-4853-8111-39212d377565": {
+"tier": "X",
+"why": ""
+},
 "s:238b4335-e95e-471b-ad55-a3d3da60a5f6": {
 "tier": "A",
 "why": "Software engineering at a healthcare company builds CS skills alongside health-industry exposure."
@@ -1168,6 +1173,14 @@
 "z:Intern---R-D-Project-Management_JR-214290-1": {
 "tier": "A",
 "why": "Medical device R&D exposure aligns with his medical devices interest and clinical product pipeline."
+},
+"z:Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738": {
+"tier": "A",
+"why": "Hands-on cell therapy process development builds on his genetics lab research and biotech interest."
+},
+"z:Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279": {
+"tier": "B",
+"why": "Biopharma manufacturing operations; process analytics could leverage his math and CS skills."
 },
 "z:eightfold-bostonscientific-563602813568250": {
 "tier": "A",
