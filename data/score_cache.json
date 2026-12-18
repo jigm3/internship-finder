@@ -107,10 +107,12 @@
 "Bose": "other",
 "Boston Dynamics": "other",
 "Boston Scientific": "healthcare",
+"Braze": "other",
 "Brevan Howard": "finance",
 "Bridge Neurotech": "healthcare",
 "Bright Machines": "other",
 "Bristol Myers Squibb": "healthcare",
+"Brookhaven Lab": "other",
 "Brown & Brown Insurance": "other",
 "Build AI": "other",
 "Businessolver": "other",
@@ -133,6 +135,7 @@
 "Cantor Fitzgerald": "finance",
 "Capstone Investment Advisors": "finance",
 "CarGurus": "other",
+"Cardinal Health": "healthcare",
 "CareSource": "healthcare",
 "Carnival Corporation": "other",
 "Cartesian Systems": "other",
@@ -171,6 +174,7 @@
 "Constellation Brands": "other",
 "Constellation Energy": "other",
 "Corcept Therapeutics": "healthcare",
+"Corning": "other",
 "Corsair": "other",
 "Costco": "other",
 "Cotiviti": "healthcare",
@@ -203,6 +207,7 @@
 "Dryft": "other",
 "Duetti": "other",
 "DwyerOmega": "other",
+"E Ink": "other",
 "EP Wealth Advisors": "finance",
 "EPRI": "other",
 "Echodyne": "other",
@@ -261,6 +266,7 @@
 "GRVTY": "other",
 "GTI Energy": "other",
 "Galaxy": "finance",
+"Galderma": "healthcare",
 "Garmin": "other",
 "Garner Health": "healthcare",
 "Gecko Robotics": "other",
@@ -281,6 +287,7 @@
 "GrayMatter Robotics": "other",
 "Gritt": "other",
 "Groma": "other",
+"Group 1001": "other",
 "HCSC": "healthcare",
 "HNTB": "other",
 "HP IQ": "other",
@@ -358,6 +365,7 @@
 "Lawrence Berkeley National Laboratory": "other",
 "Lawrence Livermore National Laboratory (LLNL)": "other",
 "Lazard": "finance",
+"Learfield Amplify": "other",
 "Legence": "other",
 "Legend Biotech": "healthcare",
 "Leidos": "other",
@@ -405,6 +413,7 @@
 "Moderna": "healthcare",
 "Molina Healthcare": "healthcare",
 "Moloco": "other",
+"Monarch Quantum": "other",
 "MongoDB": "other",
 "Monolithic Power Systems": "other",
 "Montgomery Investment Technology, Inc.": "finance",
@@ -445,6 +454,7 @@
 "Notion": "other",
 "Obsidian Entertainment": "other",
 "Octaura": "other",
+"Oil-Dri Corporation of America": "other",
 "Olsson": "other",
 "One Robot": "other",
 "OneEthos": "other",
@@ -574,6 +584,7 @@
 "Snap": "other",
 "Snorkel AI": "other",
 "Solidigm": "other",
+"Sompo International Holdings": "other",
 "Sony": "other",
 "Space Kinetic": "other",
 "SpaceX": "other",
@@ -636,6 +647,7 @@
 "TikTok": "other",
 "Tinder": "other",
 "Together AI": "other",
+"Tokio Marine North America Services": "other",
 "Toll Brothers": "other",
 "Tonic": "other",
 "Toshiba America Electronic Components": "other",
@@ -647,6 +659,7 @@
 "TransUnion": "other",
 "Trener Robotics": "other",
 "Trillium": "other",
+"Trimble": "other",
 "Trinzic": "other",
 "Truveta": "healthcare",
 "Twin Labs": "other",
@@ -958,6 +971,10 @@
 "tier": "A",
 "why": "Embedded vision engineering for a medical device company builds his CS skills in healthcare."
 },
+"s:80d48ecc-4b9e-41d2-967e-53b26e73c4f0": {
+"tier": "B",
+"why": "Pharma sales analytics builds health-industry data skills, though less clinical than research roles."
+},
 "s:81b53a9d-31ff-4481-83c9-87505d06dbab": {
 "tier": "B",
 "why": "Finance role at a biotech company; business exposure bridging to his fintech interest."
@@ -1122,6 +1139,10 @@
 "tier": "A",
 "why": "Pharma technical development with CS focus combines his software background with life sciences."
 },
+"s:e5217e17-90e2-41dc-82d1-4ece15675868": {
+"tier": "A",
+"why": "Real-world data analytics in biopharma pairs his CS skills with health research."
+},
 "s:ef469032-ac28-42a0-b8a3-09bac01d9a2b": {
 "tier": "A",
 "why": "Engineering role at a health-tech company builds software skills in a healthcare setting."
@@ -1170,17 +1191,45 @@
 "tier": "B",
 "why": "Health system operations analytics gives healthcare data exposure alongside his clinical and premed interests."
 },
+"z:35337": {
+"tier": "A",
+"why": "Health-system lab applications IT blends software work with clinical laboratory operations."
+},
 "z:Intern---R-D-Project-Management_JR-214290-1": {
 "tier": "A",
 "why": "Medical device R&D exposure aligns with his medical devices interest and clinical product pipeline."
+},
+"z:Intern--Real-World-Data-Analytics_REQ24750": {
+"tier": "A",
+"why": "Real-world data analytics in biopharma pairs his CS skills with health research."
+},
+"z:Intern_JR108118": {
+"tier": "B",
+"why": "Medical device company internship offers health-industry exposure and his device interest."
+},
+"z:Operations-Internship--Summer-2027-_20186343": {
+"tier": "B",
+"why": "Healthcare supply-chain operations offers health-industry exposure beyond pure research."
+},
+"z:Project-Engineer-Co-Op_JR108130": {
+"tier": "B",
+"why": "Medical device engineering co-op touches his device interest, though engineering-focused rather than clinical."
 },
 "z:Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738": {
 "tier": "A",
 "why": "Hands-on cell therapy process development builds on his genetics lab research and biotech interest."
 },
+"z:Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1": {
+"tier": "A",
+"why": "Clinical trial work gives direct clinical research exposure on a premed track."
+},
 "z:Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279": {
 "tier": "B",
 "why": "Biopharma manufacturing operations; process analytics could leverage his math and CS skills."
+},
+"z:Upstream-Weekend-Bioprocess-Associate-Co-Op--Part-Time-_R1609741": {
+"tier": "A",
+"why": "Hands-on biotech manufacturing co-op fits biotech interest and works around his coursework."
 },
 "z:eightfold-bostonscientific-563602813568250": {
 "tier": "A",
