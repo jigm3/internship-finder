@@ -43,6 +43,7 @@
 "Antares Nuclear": "other",
 "Anthelion Capital": "finance",
 "Aon": "other",
+"Apex Technology": "other",
 "Apple": "other",
 "Applied Materials": "other",
 "Aptima": "other",
@@ -115,10 +116,12 @@
 "Brookhaven Lab": "other",
 "Brown & Brown Insurance": "other",
 "Build AI": "other",
+"Burford Capital": "finance",
 "Businessolver": "other",
 "ByteDance": "other",
 "C3.ai": "other",
 "CACI": "other",
+"CCC Intelligent Solutions": "other",
 "CDPHP": "healthcare",
 "CFS Energy": "other",
 "CHAOS Industries": "other",
@@ -131,6 +134,7 @@
 "Calamos Investments": "finance",
 "Callaway Golf": "other",
 "Cambridge Associates": "finance",
+"Campbell Soup Company": "other",
 "Camping World": "other",
 "Cantor Fitzgerald": "finance",
 "Capstone Investment Advisors": "finance",
@@ -195,6 +199,7 @@
 "DataRobot": "other",
 "Databricks": "other",
 "Dell Technologies": "other",
+"DensityAI": "other",
 "Dexcom": "healthcare",
 "Direct Agents": "other",
 "Divergent Technologies": "other",
@@ -231,6 +236,7 @@
 "Etched": "other",
 "Eulerity": "other",
 "Eversource Energy": "other",
+"Evolve Technology": "other",
 "Exa": "other",
 "Excellus BCBS": "healthcare",
 "Expedia Group": "other",
@@ -239,6 +245,7 @@
 "Fab2": "other",
 "FactSet": "other",
 "Fanatics": "other",
+"Federal Reserve System": "other",
 "Fenwick & West": "other",
 "Figma": "other",
 "Figure": "other",
@@ -462,6 +469,7 @@
 "OpenMind": "other",
 "OpenSesame": "other",
 "Optiver": "finance",
+"OpusClip": "other",
 "Orange County Transportation Authority": "other",
 "Oscar Health": "healthcare",
 "Overland AI": "other",
@@ -519,6 +527,7 @@
 "Rambus": "other",
 "Red Bull": "other",
 "Redwood Materials": "other",
+"Redwood Research": "other",
 "Reframe Systems": "other",
 "Regeneron Pharmaceuticals": "healthcare",
 "Reliable Robotics": "other",
@@ -527,6 +536,7 @@
 "Rescale": "other",
 "Revantage Corporate Services": "other",
 "Revelyst": "other",
+"Revolution Medicines": "healthcare",
 "Reyes Coca-Cola": "other",
 "Rhoda AI": "other",
 "Riot Games": "other",
@@ -560,6 +570,7 @@
 "Samsung Semiconductor": "other",
 "San Francisco Data": "other",
 "Sanofi": "healthcare",
+"Santander": "finance",
 "Scale AI": "other",
 "Schneider Electric": "other",
 "Schonfeld": "finance",
@@ -987,6 +998,10 @@
 "tier": "A",
 "why": "AI work in pharma patient safety fits his clinical AI and software interests."
 },
+"s:8644fc48-aafa-4fcc-a209-9ed31d507c60": {
+"tier": "A",
+"why": "Research informatics in oncology drug development combines biotech research with data and software skills."
+},
 "s:87e38f04-df38-4ddd-85d6-829828cda7fa": {
 "tier": "A",
 "why": "Applied AI engineering at a health company fits his AI tools experience and health-tech goals."
@@ -1215,6 +1230,10 @@
 "tier": "B",
 "why": "Medical device engineering co-op touches his device interest, though engineering-focused rather than clinical."
 },
+"z:Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1": {
+"tier": "A",
+"why": "Hands-on analytical development in drug manufacturing fits his lab research and biotech interests."
+},
 "z:Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738": {
 "tier": "A",
 "why": "Hands-on cell therapy process development builds on his genetics lab research and biotech interest."
@@ -1226,6 +1245,10 @@
 "z:Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279": {
 "tier": "B",
 "why": "Biopharma manufacturing operations; process analytics could leverage his math and CS skills."
+},
+"z:Undergrad-Intern---Operations---Global-Supply-Chain---Remote--Summer-2027-_R-265223": {
+"tier": "B",
+"why": "Pharma supply chain operations offers industry exposure, though it is less clinical or research-focused."
 },
 "z:Upstream-Weekend-Bioprocess-Associate-Co-Op--Part-Time-_R1609741": {
 "tier": "A",
