@@ -91,6 +91,7 @@
 "Becton Dickinson": "healthcare",
 "Bedrock Robotics": "other",
 "Benchling": "healthcare",
+"Bessemer Trust": "finance",
 "BioMarin": "healthcare",
 "Biogen": "healthcare",
 "BlackRock": "finance",
@@ -105,6 +106,7 @@
 "Bobyard": "other",
 "Booz Allen": "other",
 "Booz Allen Hamilton": "other",
+"Bosch Group": "other",
 "Bose": "other",
 "Boston Dynamics": "other",
 "Boston Scientific": "healthcare",
@@ -151,6 +153,7 @@
 "Celonis": "other",
 "Cencora": "healthcare",
 "Centerfield": "other",
+"Centific": "other",
 "Cerebras": "other",
 "Cerebras Systems": "other",
 "Certa": "other",
@@ -216,8 +219,10 @@
 "E Ink": "other",
 "EP Wealth Advisors": "finance",
 "EPRI": "other",
+"Echo Neurotechnologies": "healthcare",
 "Echodyne": "other",
 "Eight Sleep": "other",
+"Element Biosciences": "healthcare",
 "Elevance Health": "healthcare",
 "Elucid": "healthcare",
 "Ema": "other",
@@ -312,6 +317,7 @@
 "Harbinger Motors": "other",
 "Healthpeak Properties": "other",
 "Heliux": "other",
+"Henry Ford Health": "healthcare",
 "Heron Power": "other",
 "Hewlett Packard Enterprise": "other",
 "HighTower Advisors": "finance",
@@ -320,6 +326,7 @@
 "Hologic": "healthcare",
 "Horizon3.ai": "other",
 "Hudson River Trading": "finance",
+"Human Computer Lab": "other",
 "Humanscale": "other",
 "Humble Robotics": "other",
 "Hypercubic": "other",
@@ -367,6 +374,7 @@
 "Keysight Technologies": "other",
 "Kira Learning": "other",
 "Koch Industries": "other",
+"Kodiak Robotics": "other",
 "L3Harris Technologies": "other",
 "LLNL": "other",
 "Laminar": "other",
@@ -431,6 +439,7 @@
 "Morgan Stanley": "finance",
 "Morph Labs": "other",
 "Moss": "other",
+"Motional": "other",
 "Motorola": "other",
 "Motorola Solutions": "other",
 "Mubit": "other",
@@ -604,6 +613,7 @@
 "Space Kinetic": "other",
 "SpaceX": "other",
 "Specter Aerospace": "other",
+"SportsMed Physical Therapy": "healthcare",
 "Springs Window Fashions": "other",
 "Stand Insurance": "other",
 "Stand Together": "other",
@@ -688,6 +698,7 @@
 "Uline": "other",
 "Ulteig": "other",
 "Underwriters Laboratories": "other",
+"Unisys": "other",
 "Universal Health Services": "healthcare",
 "University Corporation for Atmospheric Research": "other",
 "University of Phoenix": "other",
@@ -769,6 +780,10 @@
 "s:11963397-1e9e-4870-a941-12843089ea51": {
 "tier": "B",
 "why": "Technical product role at a health insurer blends his software skills with healthcare operations."
+},
+"s:1446bd51-b2e4-4180-8f37-3b4b4802b3b0": {
+"tier": "A",
+"why": "Electrical engineering R&D on medical devices fits his health-tech interests and hardware exposure."
 },
 "s:1497c112-6957-44c5-8912-4b7a454cc4ff": {
 "tier": "A",
@@ -918,6 +933,10 @@
 "tier": "X",
 "why": ""
 },
+"s:4ce4d785-aeb3-4ca0-b3ad-be632b6869f8": {
+"tier": "A",
+"why": "Machine learning on neurotechnology pairs clinical AI interest with his ML and software background."
+},
 "s:4d983fc4-cb1d-4620-8477-d1ebed7446d2": {
 "tier": "A",
 "why": "Healthcare data analytics at a major insurer; applies his math and CS skills to health systems."
@@ -958,6 +977,10 @@
 "tier": "B",
 "why": "Digital analytics in pharma operations; health-industry data experience with a bridge to tech."
 },
+"s:6559e0f3-600e-4585-90e5-6f9850464012": {
+"tier": "A",
+"why": "Embedded software for medical devices builds his CS skills in a clinical health-tech setting."
+},
 "s:663a7c79-649c-400d-b91b-5c791e4bae7e": {
 "tier": "A",
 "why": "Software for medical imaging AI; directly relevant to clinical AI interests."
@@ -969,6 +992,10 @@
 "s:6b8e3394-dd09-4734-be54-025c5d544c77": {
 "tier": "A",
 "why": "Frontend health-tech engineering builds on his existing software experience with healthcare users."
+},
+"s:7039a05e-e7b4-4deb-8812-93d1b8e44c50": {
+"tier": "A",
+"why": "Computational drug discovery combines his software skills with biotech research and genetics interests."
 },
 "s:7334fe9e-b263-4fcb-85ec-640af84c260d": {
 "tier": "A",
@@ -1102,6 +1129,10 @@
 "tier": "A",
 "why": "AI engineering at a health insurer; applies software and AI skills to healthcare."
 },
+"s:b4f52e3b-9a54-4ce0-bbb1-d59d075d0962": {
+"tier": "B",
+"why": "Health and wellness data work fits his analytics skills and interest in population health."
+},
 "s:b6a9b27c-f6d7-4cdb-9dae-ab3489c40d15": {
 "tier": "A",
 "why": "Data science at a health system; applies his coding and analytics skills to healthcare."
@@ -1170,6 +1201,10 @@
 "tier": "A",
 "why": "Real-world data analytics in biopharma pairs his CS skills with health research."
 },
+"s:edfda659-124a-4204-9b83-4520d98dc2ba": {
+"tier": "B",
+"why": "Healthcare data analytics at a clinic chain offers health-industry exposure with his analytics skills."
+},
 "s:ef469032-ac28-42a0-b8a3-09bac01d9a2b": {
 "tier": "A",
 "why": "Engineering role at a health-tech company builds software skills in a healthcare setting."
@@ -1177,6 +1212,10 @@
 "s:ef9b6fb5-d879-4284-8f7a-e3bdc6e94b37": {
 "tier": "A",
 "why": "Biotech mRNA design blends computational engineering with molecular biology, matching his genetics research and CS skills."
+},
+"s:f192925c-3391-4d61-b750-2338ffa15459": {
+"tier": "A",
+"why": "Product analytics at a diabetes device maker combines data skills with medical device health-tech."
 },
 "s:f3a25bd1-c74d-4b78-9c39-1b62e82ce6d1": {
 "tier": "B",
@@ -1194,6 +1233,10 @@
 "tier": "X",
 "why": ""
 },
+"s:f86f7e91-c53b-4d47-bfae-2ce5ce9424ad": {
+"tier": "A",
+"why": "Software development for genomic sequencing instruments matches his CS skills and genetics research."
+},
 "s:f8929a26-d623-4a1c-b50b-30312cb3b516": {
 "tier": "B",
 "why": "Product management at a health system offers healthcare business and policy exposure."
@@ -1209,6 +1252,10 @@
 "s:f9f21daf-13a6-4cdb-b1f1-5244a1757fa4": {
 "tier": "A",
 "why": "Data work at a biotech company; builds data skills alongside his genetics research."
+},
+"s:faf608e8-3f9e-446c-94c5-aeb8a6db9995": {
+"tier": "B",
+"why": "Health system product operations bridges healthcare delivery with his software and product interests."
 },
 "s:fffb6316-7e52-49fb-a4d3-871c62db7ace": {
 "tier": "A",
@@ -1226,6 +1273,10 @@
 "tier": "B",
 "why": "Clinical-setting medical records role offers healthcare operations exposure toward his premed and health-tech interests."
 },
+"z:35381": {
+"tier": "C",
+"why": "Healthcare finance internship at a health system bridges his fintech interest and healthcare focus."
+},
 "z:744000168004679": {
 "tier": "B",
 "why": "Surgical robotics company; marketing exposure to medical devices, aligns with his surgery interest."
@@ -1237,6 +1288,14 @@
 "z:Co-op_JR-214871": {
 "tier": "B",
 "why": "Co-op at a medical products company; health-industry operations exposure, though the role is vaguely described."
+},
+"z:Grad-Co-op---Oncology-Patient-Navigation---Case-Management-Strategy_R-265224": {
+"tier": "X",
+"why": "Graduate co-op role, not open to undergraduates."
+},
+"z:Hardware-Engineering-Intern": {
+"tier": "A",
+"why": "Hardware R&D at a life sciences instrument maker fits his health-tech and lab science interests."
 },
 "z:Intern---R-D---Electrical-Engineering_JR-214560-1": {
 "tier": "A",
@@ -1266,6 +1325,10 @@
 "tier": "B",
 "why": "Medical device engineering co-op touches his device interest, though engineering-focused rather than clinical."
 },
+"z:Research---Development-Co-op_R-01376866": {
+"tier": "A",
+"why": "Life sciences R&D co-op builds lab and technical skills relevant to his research and CS interests."
+},
 "z:Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1": {
 "tier": "A",
 "why": "Hands-on analytical development in drug manufacturing fits his lab research and biotech interests."
@@ -1281,6 +1344,10 @@
 "z:Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279": {
 "tier": "B",
 "why": "Biopharma manufacturing operations; process analytics could leverage his math and CS skills."
+},
+"z:Undergrad-Intern---Manufacturing-and-Clinical-Supply---Process-Development--Summer-2027-_R-259434": {
+"tier": "A",
+"why": "Biotech process development offers hands-on biopharma experience alongside his lab research."
 },
 "z:Undergrad-Intern---Operations---Global-Supply-Chain---Remote--Summer-2027-_R-265223": {
 "tier": "B",
