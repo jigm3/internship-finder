@@ -727,6 +727,7 @@
 "Warp Sciences": "other",
 "Waters": "healthcare",
 "Watts Water": "other",
+"Wawa": "other",
 "Waymo": "other",
 "Wayve": "other",
 "Wells Fargo": "finance",
@@ -1287,6 +1288,10 @@
 "z:744000168004689": {
 "tier": "B",
 "why": "Marketing work at a surgical robotics firm; health-industry exposure, but little clinical technical depth."
+},
+"z:744000168572679": {
+"tier": "A",
+"why": "Surgical robotics computer vision software; combines his CS skills with surgery-focused medical device work."
 },
 "z:Co-op_JR-214871": {
 "tier": "B",
