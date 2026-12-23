@@ -44,6 +44,7 @@
 "Anthelion Capital": "finance",
 "Aon": "other",
 "Apex Technology": "other",
+"AppLovin": "other",
 "Apple": "other",
 "Applied Materials": "other",
 "Aptima": "other",
@@ -478,6 +479,7 @@
 "North Atlantic Industries": "other",
 "Northrop Grumman": "other",
 "Notion": "other",
+"Nowadays": "other",
 "Obsidian Entertainment": "other",
 "Octaura": "other",
 "Oil-Dri Corporation of America": "other",
@@ -791,6 +793,10 @@
 "s:11963397-1e9e-4870-a941-12843089ea51": {
 "tier": "B",
 "why": "Technical product role at a health insurer blends his software skills with healthcare operations."
+},
+"s:14448cc0-3d1c-4951-95e8-357816e7a042": {
+"tier": "A",
+"why": "Clinical trial biometrics blends his math and coding skills with real clinical research exposure."
 },
 "s:1446bd51-b2e4-4180-8f37-3b4b4802b3b0": {
 "tier": "A",
@@ -1324,6 +1330,14 @@
 "tier": "A",
 "why": "Hardware R&D at a life sciences instrument maker fits his health-tech and lab science interests."
 },
+"z:Intern---Commercial-Sales_2645174": {
+"tier": "B",
+"why": "Healthcare lab sales offers health industry business exposure, though it is not clinical or technical."
+},
+"z:Intern---Internal-Audit_9916": {
+"tier": "C",
+"why": "Audit role at a healthcare company offers healthcare finance exposure that bridges to his fintech interest."
+},
 "z:Intern---R-D---Electrical-Engineering_JR-214560-1": {
 "tier": "A",
 "why": "Medical device R&D engineering; hands-on health-tech exposure that builds his engineering and medical-device interests."
@@ -1331,6 +1345,14 @@
 "z:Intern---R-D-Project-Management_JR-214290-1": {
 "tier": "A",
 "why": "Medical device R&D exposure aligns with his medical devices interest and clinical product pipeline."
+},
+"z:Intern--Biometrics_R19865": {
+"tier": "A",
+"why": "Biometrics combines statistics and programming with clinical trial research, matching his math-CS background."
+},
+"z:Intern--Infectious-Disease-Epidemiology_R19878": {
+"tier": "A",
+"why": "Epidemiology work builds health research skills and data analysis that fit his premed and CS tracks."
 },
 "z:Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171": {
 "tier": "A",
@@ -1368,6 +1390,10 @@
 "tier": "A",
 "why": "Clinical trial work gives direct clinical research exposure on a premed track."
 },
+"z:Summer-2027-Patient-Marketing-Intern--Hypophosphatasia--HCP_R-267194-1": {
+"tier": "B",
+"why": "Pharma commercial role gives healthcare industry exposure, though it is marketing rather than clinical."
+},
 "z:Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279": {
 "tier": "B",
 "why": "Biopharma manufacturing operations; process analytics could leverage his math and CS skills."
@@ -1383,6 +1409,14 @@
 "z:Upstream-Weekend-Bioprocess-Associate-Co-Op--Part-Time-_R1609741": {
 "tier": "A",
 "why": "Hands-on biotech manufacturing co-op fits biotech interest and works around his coursework."
+},
+"z:XMLNAME-2027-Intern--Global-Safety-Epidemiology--Infectious-Rare-Disease_R20390": {
+"tier": "A",
+"why": "Drug safety epidemiology combines health data analysis with clinical research relevant to his premed goals."
+},
+"z:XMLNAME-2027-Intern--TMF-Systems---Operations_R20220": {
+"tier": "A",
+"why": "Clinical trial systems work pairs his software background with direct exposure to drug development operations."
 },
 "z:eightfold-bostonscientific-563602813568250": {
 "tier": "A",
