@@ -54,6 +54,7 @@
 "Arch Capital Group": "other",
 "Ardian": "finance",
 "Ardurra": "other",
+"Arista Networks": "other",
 "Armadin": "other",
 "Arrowstreet Capital": "finance",
 "Artefact": "other",
@@ -77,6 +78,7 @@
 "BAE Systems": "other",
 "BCM One": "other",
 "BEUMER Group": "other",
+"BMO": "finance",
 "BNSF Railway": "other",
 "BNY": "finance",
 "Badger Meter": "other",
@@ -133,6 +135,7 @@
 "CME Group": "other",
 "CTGT": "other",
 "CVS Health": "healthcare",
+"CYLNDR Studios": "other",
 "Cadence Design Systems": "other",
 "Calamos Investments": "finance",
 "Callaway Golf": "other",
@@ -338,6 +341,7 @@
 "ID.me": "other",
 "IMC Trading": "finance",
 "Illinois Housing Development Authority": "other",
+"Illinois Tool Works": "other",
 "Illumio": "other",
 "Impulse Space": "other",
 "Indie": "other",
@@ -379,6 +383,7 @@
 "Kodiak Robotics": "other",
 "L3Harris Technologies": "other",
 "LLNL": "other",
+"LabCorp": "healthcare",
 "Laminar": "other",
 "Langan Engineering & Environmental Services": "other",
 "Lawrence Berkeley National Laboratory": "other",
@@ -647,6 +652,7 @@
 "Tahoe Therapeutics": "healthcare",
 "Talos": "other",
 "Tanium": "other",
+"Tapestry": "other",
 "Tarana Wireless": "other",
 "Target": "other",
 "Tencent": "other",
@@ -711,6 +717,7 @@
 "Varda Space": "other",
 "Veeam Software": "other",
 "Veeva Systems": "healthcare",
+"Velera": "healthcare",
 "Veolia": "other",
 "Verkada": "other",
 "Vertex Pharmaceuticals": "healthcare",
@@ -973,6 +980,10 @@
 "tier": "A",
 "why": "AI solutions work in healthcare builds his software background and health-tech interests directly."
 },
+"s:60857604-d7da-41fe-8e35-b3a28deaff9a": {
+"tier": "A",
+"why": "Embedded systems for genomic sequencing instruments combines his CS background with life sciences hardware."
+},
 "s:60be7de4-e01f-4279-9e3b-cbba3d97c638": {
 "tier": "A",
 "why": "Product engineering in health-tech pairs his software strengths with healthcare domain exposure."
@@ -1016,6 +1027,10 @@
 "s:77e6d126-6390-4314-bfaf-1b5bbba76a0e": {
 "tier": "A",
 "why": "AI applied to healthcare operations matches his AI tooling and clinical AI interests."
+},
+"s:78fb45a7-77bb-489d-bec1-0423bd729932": {
+"tier": "A",
+"why": "Pharma data work builds his software and data skills within life sciences."
 },
 "s:79f212dc-1c24-4d04-95fa-4d3b0daf622d": {
 "tier": "A",
@@ -1172,6 +1187,10 @@
 "s:ca9c0ac9-13e8-4efd-b775-a315217ea5b0": {
 "tier": "A",
 "why": "Hardware for brain-computer interface devices; fits his medical device and clinical interests."
+},
+"s:cbcf3241-1e3a-4183-a257-b3dc437e9d00": {
+"tier": "A",
+"why": "Biotech bioanalytics plus AI operations matches his CS skills and genetics lab research."
 },
 "s:cdbf022a-351c-415b-9363-c101fb564977": {
 "tier": "A",
