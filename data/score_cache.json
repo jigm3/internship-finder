@@ -84,6 +84,7 @@
 "BNY": "finance",
 "Badger Meter": "other",
 "Bank of Montreal": "finance",
+"Barclays": "finance",
 "Barracuda Networks": "other",
 "Barry's": "other",
 "Base Power": "other",
@@ -405,6 +406,7 @@
 "Lucid Motors": "other",
 "Lumentum": "other",
 "Lutron Electronics": "other",
+"MITRE": "other",
 "Macy's": "other",
 "Madison International Realty": "finance",
 "MakerMaker": "other",
@@ -417,6 +419,7 @@
 "Matic": "other",
 "McKinstry": "other",
 "Medline": "healthcare",
+"Member Solutions": "other",
 "Menasha Corporation": "other",
 "MerQube": "finance",
 "Merck & Co.": "healthcare",
@@ -771,7 +774,8 @@
 "iHeartMedia": "other",
 "nLIGHT": "other",
 "onepot": "other",
-"onsemi": "other"
+"onsemi": "other",
+"tarte cosmetics": "other"
 },
 "listings": {
 "s:048f06f7-cfb7-4d36-a4ed-f717dd172112": {
@@ -1361,6 +1365,10 @@
 "z:Intern--Real-World-Data-Analytics_REQ24750": {
 "tier": "A",
 "why": "Real-world data analytics in biopharma pairs his CS skills with health research."
+},
+"z:Intern-Co-op---Regulatory-Affairs---San-Diego--CA---Summer-2027_597863": {
+"tier": "B",
+"why": "Medical device regulatory exposure at Philips; touches health-tech and FDA policy interests."
 },
 "z:Intern_JR108118": {
 "tier": "B",
