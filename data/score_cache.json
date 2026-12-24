@@ -188,6 +188,7 @@
 "Connelly Partners": "other",
 "Constellation Brands": "other",
 "Constellation Energy": "other",
+"Consumers Credit Union": "finance",
 "Corcept Therapeutics": "healthcare",
 "Corning": "other",
 "Corsair": "other",
@@ -201,6 +202,8 @@
 "Crusoe": "other",
 "Crystal Dynamics": "other",
 "Cyvl": "other",
+"D. E. Shaw": "finance",
+"DLB Associates": "other",
 "DMC Engineering": "other",
 "DP World": "other",
 "DRW": "finance",
@@ -639,6 +642,7 @@
 "Starfish Space": "other",
 "State Street": "finance",
 "Steven's Capital Management": "finance",
+"Stevens Capital Management": "finance",
 "Stoke Space": "other",
 "Stratolaunch": "other",
 "Stripe": "other",
@@ -1082,6 +1086,10 @@
 "tier": "X",
 "why": ""
 },
+"s:8f655524-9453-4c27-8dad-18456eb31071": {
+"tier": "A",
+"why": "Healthcare AI deployment work builds on his clinical AI interest and health-startup software experience."
+},
 "s:93f819bd-78fe-4578-b67f-256a0670daaa": {
 "tier": "B",
 "why": "Product management at an insulin device maker offers medical device industry exposure."
@@ -1350,6 +1358,10 @@
 "tier": "A",
 "why": "Surgical robotics computer vision software; combines his CS skills with surgery-focused medical device work."
 },
+"z:744000168821019": {
+"tier": "A",
+"why": "AI research at a surgical robotics company combines his CS skills with medical devices and surgery interests."
+},
 "z:Co-op_JR-214871": {
 "tier": "B",
 "why": "Co-op at a medical products company; health-industry operations exposure, though the role is vaguely described."
@@ -1413,6 +1425,14 @@
 "z:Research---Development-Co-op_R-01376866": {
 "tier": "A",
 "why": "Life sciences R&D co-op builds lab and technical skills relevant to his research and CS interests."
+},
+"z:Spring-2027-Co-op-Business-Process-Excellence--HR-Transformation_REQ-31104-1": {
+"tier": "B",
+"why": "Pharma process-improvement co-op gives health-industry business exposure, but it is largely internal HR work."
+},
+"z:Spring-Co-Op-2027--Supply-Chain-Master-Data-Management_REQ-31000-1": {
+"tier": "B",
+"why": "Pharma supply chain data operations offers industry exposure and data skills, though not clinical."
 },
 "z:Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1": {
 "tier": "A",
