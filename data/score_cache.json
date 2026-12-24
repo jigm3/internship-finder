@@ -257,6 +257,7 @@
 "Excellus BCBS": "healthcare",
 "Expedia Group": "other",
 "FHLBank Chicago": "finance",
+"FOX": "other",
 "FSH Technologies": "other",
 "Fab2": "other",
 "FactSet": "other",
@@ -311,6 +312,7 @@
 "Gritt": "other",
 "Groma": "other",
 "Group 1001": "other",
+"Guardant Health": "healthcare",
 "Guidehouse": "other",
 "HCSC": "healthcare",
 "HNTB": "other",
@@ -866,6 +868,10 @@
 "tier": "A",
 "why": "Technology analysis within a health system; software work in healthcare delivery."
 },
+"s:29e18478-ec42-4070-b1fd-954f81cf4bd5": {
+"tier": "A",
+"why": "Data science in genomics pairs his math and CS training with computational biology research."
+},
 "s:2dac3902-ab3f-4775-960e-cc8997e15bc2": {
 "tier": "A",
 "why": "Software engineering for surgical robotics combines his SWE experience with his surgery career goal."
@@ -1082,6 +1088,10 @@
 "tier": "B",
 "why": "Health-policy financial analysis for government programs; bridges his healthcare interest and finance interest."
 },
+"s:8c47fcde-3861-41b1-bad1-d8c3e1331631": {
+"tier": "A",
+"why": "Software engineering at a cancer diagnostics company uses his SWE experience in a life sciences setting."
+},
 "s:8d56b883-ad20-4375-bb8e-bc6f1460e609": {
 "tier": "X",
 "why": ""
@@ -1089,6 +1099,10 @@
 "s:8f655524-9453-4c27-8dad-18456eb31071": {
 "tier": "A",
 "why": "Healthcare AI deployment work builds on his clinical AI interest and health-startup software experience."
+},
+"s:91d8e1a3-efb7-4784-b487-e2a495a99284": {
+"tier": "A",
+"why": "AI software work at a genomics company fits his clinical AI and computational biology interests."
 },
 "s:93f819bd-78fe-4578-b67f-256a0670daaa": {
 "tier": "B",
@@ -1222,6 +1236,10 @@
 "tier": "A",
 "why": "Biotech bioanalytics plus AI operations matches his CS skills and genetics lab research."
 },
+"s:cc611625-786c-44f1-968d-f9c2dcc1bb4a": {
+"tier": "A",
+"why": "Web application development in a cancer genomics company matches his software background and health focus."
+},
 "s:cdbf022a-351c-415b-9363-c101fb564977": {
 "tier": "A",
 "why": "Sequencing software in genomics; combines his CS skills with his genetics lab work."
@@ -1262,6 +1280,10 @@
 "tier": "A",
 "why": "Real-world data analytics in biopharma pairs his CS skills with health research."
 },
+"s:e760204c-700f-47b2-8867-0c37fd5b547a": {
+"tier": "A",
+"why": "Analytics at a cancer genomics company builds data skills with direct oncology relevance."
+},
 "s:edfda659-124a-4204-9b83-4520d98dc2ba": {
 "tier": "B",
 "why": "Healthcare data analytics at a clinic chain offers health-industry exposure with his analytics skills."
@@ -1281,6 +1303,10 @@
 "s:f3a25bd1-c74d-4b78-9c39-1b62e82ce6d1": {
 "tier": "B",
 "why": "Merchant-side health product role provides healthcare marketplace exposure and product experience."
+},
+"s:f49fbeee-8f3c-4c12-9e7f-022d133abd73": {
+"tier": "A",
+"why": "Medical device software work combines his CS strength with clinical and device exposure."
 },
 "s:f6922c6c-c6de-4955-8617-ed66b1eea2a6": {
 "tier": "A",
