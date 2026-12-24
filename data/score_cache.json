@@ -308,6 +308,7 @@
 "Gritt": "other",
 "Groma": "other",
 "Group 1001": "other",
+"Guidehouse": "other",
 "HCSC": "healthcare",
 "HNTB": "other",
 "HP IQ": "other",
@@ -467,6 +468,7 @@
 "Netic": "other",
 "Neuralink": "healthcare",
 "NeuroSpark": "healthcare",
+"Neurocrine Biosciences": "healthcare",
 "New York ISO": "other",
 "New York Mets": "other",
 "Nex": "other",
@@ -484,6 +486,7 @@
 "Notion": "other",
 "Nowadays": "other",
 "Obsidian Entertainment": "other",
+"OceanX": "other",
 "Octaura": "other",
 "Oil-Dri Corporation of America": "other",
 "Olsson": "other",
@@ -513,6 +516,7 @@
 "Parsons": "other",
 "Parspec": "other",
 "Peak Energy": "other",
+"Penta Group": "other",
 "Peraton": "other",
 "Perpay": "other",
 "Philadelphia Gas Works": "other",
@@ -1182,6 +1186,14 @@
 "tier": "X",
 "why": ""
 },
+"s:c32e74c9-394b-4137-b10f-9b322f651fcc": {
+"tier": "A",
+"why": "Biotech internship offers exposure to drug development and possible research or computational work."
+},
+"s:c35cde84-173e-47f1-8cb1-cc1a3860686c": {
+"tier": "A",
+"why": "Applied AI and R&D IT in pharma directly combines his software strengths with biomedical research."
+},
 "s:c4157ca6-6683-4211-a89c-4017ce63e8bf": {
 "tier": "A",
 "why": "Software engineering at a hospital operator; builds his software skills in clinical settings."
@@ -1214,6 +1226,10 @@
 "tier": "B",
 "why": "Product management for a healthcare supplies company; business exposure to the health industry."
 },
+"s:d4529ce3-ca7e-4ad1-bcec-0b22c5095bf6": {
+"tier": "B",
+"why": "Pharma commercial analytics builds data skills applicable to health industry work alongside his CS background."
+},
 "s:d758e83a-11e4-44be-9758-0accaa82c352": {
 "tier": "A",
 "why": "Software engineering at a life sciences and diagnostics company; fits his CS track."
@@ -1221,6 +1237,10 @@
 "s:dc947ab9-8c33-459e-a9c0-cda0637fb5a5": {
 "tier": "A",
 "why": "Applied clinical AI research combines his CS skills with clinical exposure and medicine interest."
+},
+"s:de1abc5c-c906-484c-8bd5-84c8c6405386": {
+"tier": "A",
+"why": "Clinical data engineering merges his software skills with clinical research and trial data."
 },
 "s:de7fe0e3-6022-4f95-a291-1b8cc48f3f10": {
 "tier": "A",
@@ -1309,6 +1329,14 @@
 "z:35381": {
 "tier": "C",
 "why": "Healthcare finance internship at a health system bridges his fintech interest and healthcare focus."
+},
+"z:35463": {
+"tier": "B",
+"why": "Health system legal work offers exposure to healthcare regulation and hospital operations."
+},
+"z:35466": {
+"tier": "B",
+"why": "Health system donor work gives insight into hospital operations and mission-driven healthcare administration."
 },
 "z:744000168004679": {
 "tier": "B",
