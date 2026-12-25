@@ -392,6 +392,7 @@
 "Koch Industries": "other",
 "Kodiak Robotics": "other",
 "L3Harris Technologies": "other",
+"LG Energy Solution Vertech": "other",
 "LLNL": "other",
 "LabCorp": "healthcare",
 "Laminar": "other",
@@ -438,6 +439,7 @@
 "Metalenz": "other",
 "Metamorphic": "other",
 "Method": "other",
+"Metropolitan Family Services": "other",
 "Metropolitan Transportation Authority": "other",
 "Microchip Technology": "other",
 "Micron": "other",
@@ -643,6 +645,7 @@
 "Springs Window Fashions": "other",
 "Stand Insurance": "other",
 "Stand Together": "other",
+"Stanford University": "other",
 "Stantec": "other",
 "Staples": "other",
 "Starfish Space": "other",
@@ -670,6 +673,7 @@
 "TRC Companies": "other",
 "TTM Technologies": "other",
 "Tahoe Therapeutics": "healthcare",
+"Takeda": "healthcare",
 "Talos": "other",
 "Tanium": "other",
 "Tapestry": "other",
@@ -893,6 +897,10 @@
 "tier": "A",
 "why": "Data management for clinical education at a health system; combines data skills with clinical exposure."
 },
+"s:31930c75-21c4-460c-a8cf-a5f8336774d0": {
+"tier": "B",
+"why": "Pharma quality systems internship provides regulated life-sciences operations experience."
+},
 "s:3269a8e7-99ce-41bb-bffb-4015d4310f95": {
 "tier": "A",
 "why": "Medical device test engineering at a neurotech firm offers clinical-device exposure and engineering rigor."
@@ -940,6 +948,10 @@
 "s:41594944-0d03-4204-81e9-049d182d2825": {
 "tier": "A",
 "why": "AI product engineering for health data; fits his clinical AI and software interests directly."
+},
+"s:41fb6e07-a2c6-4362-aa3a-ebd585b667c9": {
+"tier": "A",
+"why": "Applies ML to pharmaceutical manufacturing, combining his CS strengths with life sciences work."
 },
 "s:42318e96-d742-4296-a6bd-0882841b3b66": {
 "tier": "B",
@@ -1145,6 +1157,10 @@
 "tier": "X",
 "why": ""
 },
+"s:9fe8ed29-4887-4730-8298-a41591617bed": {
+"tier": "B",
+"why": "Business excellence role in pharma offers operations and process exposure, useful for his healthcare-finance interest."
+},
 "s:9fed7089-fee2-42d5-9fda-8831aeb4c8ec": {
 "tier": "A",
 "why": "Life sciences cloud software engineering builds his CS skills in pharma and clinical data."
@@ -1168,6 +1184,10 @@
 "s:a89f9547-cc00-46e5-8834-dc05a3cd9ac1": {
 "tier": "A",
 "why": "Pharma data science and engineering combines his math, CS, and healthcare interests."
+},
+"s:aca06bb4-a1c1-4bf1-8bb9-51d7cf8787b3": {
+"tier": "A",
+"why": "Data engineering on biopharma process data builds his software skills in a life-sciences setting."
 },
 "s:ad26bc9a-163b-4cd2-9ac6-a5417323f472": {
 "tier": "X",
@@ -1292,6 +1312,10 @@
 "s:e760204c-700f-47b2-8867-0c37fd5b547a": {
 "tier": "A",
 "why": "Analytics at a cancer genomics company builds data skills with direct oncology relevance."
+},
+"s:eb118b28-47ed-4870-b5fd-3afa67f858bf": {
+"tier": "B",
+"why": "Pharma quality systems work gives regulated life-sciences operations exposure in the health industry."
 },
 "s:edfda659-124a-4204-9b83-4520d98dc2ba": {
 "tier": "B",
