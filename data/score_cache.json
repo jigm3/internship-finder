@@ -121,6 +121,7 @@
 "Bright Machines": "other",
 "Bristol Myers Squibb": "healthcare",
 "Brookhaven Lab": "other",
+"Brooklyn Public Library": "other",
 "Brown & Brown Insurance": "other",
 "Build AI": "other",
 "Burford Capital": "finance",
@@ -383,6 +384,7 @@
 "K1": "finance",
 "KLA": "other",
 "KLA Corporation": "other",
+"Kaiser Permanente": "healthcare",
 "Kensho": "other",
 "Keyfactor": "other",
 "Keysight Technologies": "other",
@@ -546,6 +548,7 @@
 "Prophet": "other",
 "Prosper Global": "other",
 "PsiQuantum": "other",
+"Public Service Enterprise Group": "other",
 "Publicis Groupe": "other",
 "Punchcut": "finance",
 "Pure Storage": "other",
@@ -652,6 +655,7 @@
 "Subtotal": "other",
 "Sun Life": "finance",
 "Sunday Robotics": "other",
+"Sunoco": "other",
 "Superhuman": "other",
 "Susquehanna International Group": "finance",
 "Susquehanna International Group (SIG)": "finance",
@@ -1183,6 +1187,10 @@
 "s:b297a1b8-72ee-4294-bfc7-b1b54200763b": {
 "tier": "A",
 "why": "AI engineering at a health insurer; applies software and AI skills to healthcare."
+},
+"s:b4d9854f-0c40-4282-b0fd-61e56e85b0bc": {
+"tier": "A",
+"why": "Hands-on healthcare data work at a major health system builds his CS and clinical-data interests."
 },
 "s:b4f52e3b-9a54-4ce0-bbb1-d59d075d0962": {
 "tier": "B",
