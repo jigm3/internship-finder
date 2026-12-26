@@ -42,6 +42,7 @@
 "Antares": "other",
 "Antares Nuclear": "other",
 "Anthelion Capital": "finance",
+"Antunes": "other",
 "Aon": "other",
 "Apex Technology": "other",
 "AppLovin": "other",
@@ -147,6 +148,7 @@
 "Campbell Soup Company": "other",
 "Camping World": "other",
 "Cantor Fitzgerald": "finance",
+"Capcom": "other",
 "Capstone Investment Advisors": "finance",
 "CarGurus": "other",
 "Cardinal Health": "healthcare",
@@ -190,6 +192,7 @@
 "Connelly Partners": "other",
 "Constellation Brands": "other",
 "Constellation Energy": "other",
+"Constellis": "other",
 "Consumers Credit Union": "finance",
 "Corcept Therapeutics": "healthcare",
 "Corning": "other",
@@ -211,6 +214,7 @@
 "DRW": "finance",
 "DTCC": "other",
 "DV Trading": "finance",
+"DZYNE Technologies": "other",
 "Danaher": "healthcare",
 "DataRobot": "other",
 "Databricks": "other",
@@ -229,6 +233,7 @@
 "Duetti": "other",
 "DwyerOmega": "other",
 "E Ink": "other",
+"ENFOS": "other",
 "EP Wealth Advisors": "finance",
 "EPRI": "other",
 "Echo Neurotechnologies": "healthcare",
@@ -241,6 +246,7 @@
 "Emerson Collective": "other",
 "Empire State Realty Trust": "other",
 "Encore": "other",
+"Endeavour": "other",
 "Energy Solutions": "other",
 "Engramme": "healthcare",
 "Enova": "finance",
@@ -355,6 +361,7 @@
 "ICONIQ Capital": "finance",
 "ID.me": "other",
 "IMC Trading": "finance",
+"IPG Photonics": "other",
 "Illinois Housing Development Authority": "other",
 "Illinois Tool Works": "other",
 "Illumio": "other",
@@ -404,6 +411,7 @@
 "LabCorp": "healthcare",
 "Laminar": "other",
 "Langan Engineering & Environmental Services": "other",
+"Lanteris Space Systems": "other",
 "Lawrence Berkeley National Laboratory": "other",
 "Lawrence Livermore National Laboratory (LLNL)": "other",
 "Lazard": "finance",
@@ -422,6 +430,8 @@
 "Lucid Motors": "other",
 "Lumentum": "other",
 "Lutron Electronics": "other",
+"MACOM": "other",
+"MIT Lincoln Laboratory": "other",
 "MITRE": "other",
 "MS Transverse Insurance Group": "other",
 "Macy's": "other",
@@ -458,6 +468,7 @@
 "Minitab": "other",
 "Mistral AI": "other",
 "Moderna": "healthcare",
+"Modine": "other",
 "Molina Healthcare": "healthcare",
 "Moloco": "other",
 "Monarch Quantum": "other",
@@ -478,6 +489,7 @@
 "NASA Jet Propulsion Laboratory": "other",
 "NBCUniversal": "other",
 "NVIDIA": "other",
+"National Basketball Players Association": "other",
 "Neptune Medical": "healthcare",
 "Nestle": "other",
 "NetApp": "other",
@@ -488,6 +500,7 @@
 "Neurocrine Biosciences": "healthcare",
 "New York ISO": "other",
 "New York Mets": "other",
+"New York Power Authority": "other",
 "Nex": "other",
 "NextToken": "other",
 "Nikkiso": "other",
@@ -502,6 +515,7 @@
 "Northrop Grumman": "other",
 "Northrop Grumman Federal Credit Union": "finance",
 "Notion": "other",
+"Novacore": "other",
 "Nowadays": "other",
 "Obsidian Entertainment": "other",
 "OceanX": "other",
@@ -528,7 +542,9 @@
 "Pacific Life": "other",
 "Pacific Northwest National Laboratory": "other",
 "Palantir": "other",
+"Palomar Products": "other",
 "Panasonic Holdings": "other",
+"Panduit": "other",
 "Parabola": "other",
 "ParetoHealth": "healthcare",
 "Parsons": "other",
@@ -575,6 +591,7 @@
 "Rambus": "other",
 "Randa Apparel & Accessories": "other",
 "Red Bull": "other",
+"Redwire": "other",
 "Redwood Materials": "other",
 "Redwood Research": "other",
 "Reframe Systems": "other",
@@ -609,6 +626,7 @@
 "SAAZ Micro": "other",
 "SAIC": "other",
 "SK hynix": "other",
+"SPX Technologies": "other",
 "SRI International": "other",
 "STV": "other",
 "SageSure": "other",
@@ -621,6 +639,7 @@
 "San Francisco Data": "other",
 "Sanofi": "healthcare",
 "Santander": "finance",
+"Sargent & Lundy": "other",
 "Scale AI": "other",
 "Schneider Electric": "other",
 "Schonfeld": "finance",
@@ -629,6 +648,7 @@
 "Seagate Technology": "other",
 "Seasats": "other",
 "Semgrep": "other",
+"Sephora": "other",
 "Serval": "other",
 "SetPoint Medical": "healthcare",
 "Seven Research": "other",
@@ -686,6 +706,7 @@
 "TRC Companies": "other",
 "TTM Technologies": "other",
 "Tahoe Therapeutics": "healthcare",
+"Take Two": "other",
 "Takeda": "healthcare",
 "Talos": "other",
 "Tanium": "other",
@@ -702,6 +723,7 @@
 "The Brattle Group": "other",
 "The Clearing House": "finance",
 "The Design Rules Company": "other",
+"The Energy Authority": "other",
 "The Federal Reserve System": "finance",
 "The New School": "other",
 "The New York Times": "other",
@@ -749,6 +771,7 @@
 "University Corporation for Atmospheric Research": "other",
 "University of Phoenix": "other",
 "UntilLabs": "other",
+"Valley National Bank": "finance",
 "Vanderlande Industries": "other",
 "Vanguard": "finance",
 "Varda Space": "other",
@@ -756,6 +779,7 @@
 "Veeva Systems": "healthcare",
 "Velera": "healthcare",
 "Veolia": "other",
+"Veracity Insurance Solutions": "other",
 "Verkada": "other",
 "Vertex Pharmaceuticals": "healthcare",
 "ViaSat": "other",
@@ -817,6 +841,10 @@
 "s:0608b7e5-7ebb-48ff-84fb-1f261025e8f3": {
 "tier": "A",
 "why": "Product engineering at a health insurer; software work in healthcare fits his CS track."
+},
+"s:09207ab7-f958-4643-9c0d-b22c9ab8bdec": {
+"tier": "A",
+"why": "Analytics dashboards and process automation in pharma leverage his coding skills in life sciences."
 },
 "s:10347b2a-79ed-4cbc-991c-51a991fedf60": {
 "tier": "A",
@@ -1022,6 +1050,10 @@
 "tier": "X",
 "why": ""
 },
+"s:5bdc92ba-6d5b-44ab-972a-090831a0e32a": {
+"tier": "A",
+"why": "Research IT and data science for preclinical research merges his software skills with biomedical research."
+},
 "s:5d76baf6-4844-4194-bbcc-1389f637363d": {
 "tier": "X",
 "why": ""
@@ -1041,6 +1073,10 @@
 "s:60be7de4-e01f-4279-9e3b-cbba3d97c638": {
 "tier": "A",
 "why": "Product engineering in health-tech pairs his software strengths with healthcare domain exposure."
+},
+"s:61ca4c23-3b72-4845-bac6-580c44e9cd6a": {
+"tier": "A",
+"why": "Human health and performance research group combines biomedical science with his software and data background."
 },
 "s:64fc9e4f-45be-4e8b-96fc-534ec549c7dd": {
 "tier": "B",
@@ -1150,6 +1186,10 @@
 "tier": "A",
 "why": "Machine learning research in biology combines his CS strengths with computational biology interests."
 },
+"s:96bd1287-c5c2-4f3c-a36d-bf038f9c2fb7": {
+"tier": "A",
+"why": "IT systems work in pharma manufacturing uses his software background in a life sciences setting."
+},
 "s:97313dbe-1dd3-42dd-9223-022a2318d726": {
 "tier": "A",
 "why": "AI/ML work at a surgical robotics company aligns directly with his surgery and clinical AI goals."
@@ -1185,6 +1225,10 @@
 "s:a108ad1b-5f10-4f6c-ae91-95ca1c4d865e": {
 "tier": "A",
 "why": "Backend health-tech engineering leverages his systems experience from the stock exchange internship."
+},
+"s:a117f14e-2788-4d15-8f21-2f9bea8ad3ab": {
+"tier": "A",
+"why": "Human physiology and performance research pairs health science with sensing and data engineering skills."
 },
 "s:a5acdfe8-d038-472e-bc4d-49b96b756367": {
 "tier": "A",
@@ -1242,6 +1286,10 @@
 "tier": "A",
 "why": "Pharmacy data aggregation in healthcare; combines data skills with medication-related work."
 },
+"s:ba0eee63-4864-48fc-9f54-502941a6ee33": {
+"tier": "A",
+"why": "Precision medicine work connects to his genomics research interest and clinical-facing goals."
+},
 "s:c1b5b8bc-5c6a-4f51-b2ed-4274bda5ec69": {
 "tier": "A",
 "why": "AI product work in healthcare combines his AI-assisted tools interest with clinical applications."
@@ -1261,6 +1309,10 @@
 "s:c4157ca6-6683-4211-a89c-4017ce63e8bf": {
 "tier": "A",
 "why": "Software engineering at a hospital operator; builds his software skills in clinical settings."
+},
+"s:c93c8c8f-9037-41bd-9ae4-fdb69e19839d": {
+"tier": "A",
+"why": "Data science in pharma manufacturing and supply applies his math and CS background to biotech."
 },
 "s:c984c8b9-20d3-4bcf-903a-d67c3ef4e1cf": {
 "tier": "A",
@@ -1346,6 +1398,10 @@
 "tier": "A",
 "why": "Biotech mRNA design blends computational engineering with molecular biology, matching his genetics research and CS skills."
 },
+"s:f033e8cc-2b02-426f-84d1-6f78158bfb37": {
+"tier": "A",
+"why": "AI/ML and data engineering inside a major biotech company directly uses his CS skills in life sciences."
+},
 "s:f192925c-3391-4d61-b750-2338ffa15459": {
 "tier": "A",
 "why": "Product analytics at a diabetes device maker combines data skills with medical device health-tech."
@@ -1393,6 +1449,10 @@
 "s:faf608e8-3f9e-446c-94c5-aeb8a6db9995": {
 "tier": "B",
 "why": "Health system product operations bridges healthcare delivery with his software and product interests."
+},
+"s:fe876549-f88f-433e-a202-336319e2be2e": {
+"tier": "A",
+"why": "Pharma data analytics and digital tools use his software skills in life sciences."
 },
 "s:fffb6316-7e52-49fb-a4d3-871c62db7ace": {
 "tier": "A",
