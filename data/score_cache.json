@@ -14,6 +14,7 @@
 "Acuity Insurance": "other",
 "Addepar": "other",
 "Adobe": "other",
+"Advantest": "other",
 "AeroVironment": "other",
 "Aerospace Corporation": "other",
 "Aevius Labs": "other",
@@ -66,6 +67,7 @@
 "Arup": "other",
 "Ascension": "healthcare",
 "AspenTech": "other",
+"Associated": "other",
 "Assurant": "other",
 "Astera": "other",
 "Astera Labs": "other",
@@ -97,6 +99,7 @@
 "Baxter International": "healthcare",
 "Becton Dickinson": "healthcare",
 "Bedrock Robotics": "other",
+"Beech-Nut Nutrition Company": "other",
 "Benchling": "healthcare",
 "Bessemer Trust": "finance",
 "BetaNXT": "finance",
@@ -118,6 +121,7 @@
 "Bosch Home Comfort": "other",
 "Bose": "other",
 "Boston Dynamics": "other",
+"Boston Public Health Commission": "healthcare",
 "Boston Scientific": "healthcare",
 "Braze": "other",
 "Brevan Howard": "finance",
@@ -139,6 +143,7 @@
 "CHAOS Industries": "other",
 "CHIRP Robotics": "other",
 "CIBC": "finance",
+"CLEAR": "other",
 "CME Group": "other",
 "CTGT": "other",
 "CVS Health": "healthcare",
@@ -530,6 +535,7 @@
 "Novacore": "other",
 "Nowadays": "other",
 "Obsidian Entertainment": "other",
+"OceanFirst Bank": "finance",
 "OceanX": "other",
 "Octaura": "other",
 "Oil-Dri Corporation of America": "other",
@@ -728,6 +734,7 @@
 "Tapestry": "other",
 "Tarana Wireless": "other",
 "Target": "other",
+"Teledyne": "other",
 "Tencent": "other",
 "Tenstorrent": "other",
 "Teradyne": "other",
@@ -1313,6 +1320,10 @@
 "tier": "A",
 "why": "Precision medicine work connects to his genomics research interest and clinical-facing goals."
 },
+"s:bfa2a2f7-b844-42b7-9393-91fdde11eea5": {
+"tier": "B",
+"why": "Public health innovation fellowship; fits health-system and policy interests; eligibility unverified."
+},
 "s:c1b5b8bc-5c6a-4f51-b2ed-4274bda5ec69": {
 "tier": "A",
 "why": "AI product work in healthcare combines his AI-assisted tools interest with clinical applications."
@@ -1397,6 +1408,10 @@
 "tier": "A",
 "why": "Real-world data analytics in biopharma pairs his CS skills with health research."
 },
+"s:e5f6277a-9b8e-4ecc-8d00-10525d4b8209": {
+"tier": "B",
+"why": "Hands-on school health navigation work gives clinical-adjacent exposure and supports his language-access interests."
+},
 "s:e760204c-700f-47b2-8867-0c37fd5b547a": {
 "tier": "A",
 "why": "Analytics at a cancer genomics company builds data skills with direct oncology relevance."
@@ -1432,6 +1447,10 @@
 "s:f3a25bd1-c74d-4b78-9c39-1b62e82ce6d1": {
 "tier": "B",
 "why": "Merchant-side health product role provides healthcare marketplace exposure and product experience."
+},
+"s:f3e708b5-ce6e-4a3c-91f6-6cf8b45c4d95": {
+"tier": "A",
+"why": "Builds AI tools for public health, combining his software skills with health-focused work."
 },
 "s:f3f679da-3ab2-4632-b60f-7abe72949dff": {
 "tier": "A",
