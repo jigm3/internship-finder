@@ -65,6 +65,7 @@
 "Artefact": "other",
 "Arthur J. Gallagher & Co.": "other",
 "Arup": "other",
+"Ascendis Pharma": "healthcare",
 "Ascension": "healthcare",
 "AspenTech": "other",
 "Associated": "other",
@@ -108,6 +109,7 @@
 "BlackRock": "finance",
 "Blackhawk Network Holdings": "other",
 "Blacksmith": "other",
+"Blackstone": "finance",
 "Blizzard Entertainment": "other",
 "Bloom Energy": "other",
 "Blount Fine Foods": "other",
@@ -413,6 +415,7 @@
 "Kensho": "other",
 "Keyfactor": "other",
 "Keysight Technologies": "other",
+"KiddeFenwal": "other",
 "Kira Learning": "other",
 "Klein Tools": "other",
 "Koch Industries": "other",
@@ -430,6 +433,7 @@
 "Learfield Amplify": "other",
 "Legence": "other",
 "Legend Biotech": "healthcare",
+"Legrand": "other",
 "Leidos": "other",
 "Lifeway": "other",
 "Lightmatter": "other",
@@ -657,6 +661,7 @@
 "Samsung": "other",
 "Samsung Research America": "other",
 "Samsung Semiconductor": "other",
+"San Diego Zoo Wildlife Alliance": "other",
 "San Francisco Data": "other",
 "Sanofi": "healthcare",
 "Santander": "finance",
@@ -738,6 +743,7 @@
 "Tencent": "other",
 "Tenstorrent": "other",
 "Teradyne": "other",
+"TerraForm Power": "other",
 "TerraPower": "other",
 "Terranova": "other",
 "Tesla": "other",
@@ -796,6 +802,7 @@
 "University Corporation for Atmospheric Research": "other",
 "University of Phoenix": "other",
 "UntilLabs": "other",
+"VAST": "other",
 "Valley National Bank": "finance",
 "Vanderlande Industries": "other",
 "Vanguard": "finance",
@@ -955,6 +962,10 @@
 "s:2dac3902-ab3f-4775-960e-cc8997e15bc2": {
 "tier": "A",
 "why": "Software engineering for surgical robotics combines his SWE experience with his surgery career goal."
+},
+"s:2dd321ff-215f-444e-8318-c743bd542c39": {
+"tier": "A",
+"why": "Healthcare payer IT work on encounter data automation; builds his software and AI-tooling skills."
 },
 "s:2f789670-e408-4083-8c56-78c3954a15f2": {
 "tier": "A",
@@ -1527,6 +1538,10 @@
 "z:35466": {
 "tier": "B",
 "why": "Health system donor work gives insight into hospital operations and mission-driven healthcare administration."
+},
+"z:44ACCFCE47": {
+"tier": "A",
+"why": "Rare-disease biopharma internship; fits his genetics research and eventual clinical interests."
 },
 "z:744000168004679": {
 "tier": "B",
