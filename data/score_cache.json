@@ -31,6 +31,7 @@
 "Allen Institute": "healthcare",
 "Allstate": "other",
 "Altice USA": "other",
+"Altis": "other",
 "Amazon": "other",
 "Amazon.com Services LLC": "other",
 "American Century Investments": "finance",
@@ -184,6 +185,7 @@
 "Chemours": "other",
 "Chicago Trading Company": "finance",
 "ChukMedia": "other",
+"Cigna": "healthcare",
 "Circleback": "other",
 "Cisco": "other",
 "Citadel": "finance",
@@ -461,6 +463,7 @@
 "Lumentum": "other",
 "Lutron Electronics": "other",
 "Lynco Products": "other",
+"M&T Bank": "finance",
 "MACOM": "other",
 "MIT Lincoln Laboratory": "other",
 "MITRE": "other",
@@ -626,6 +629,7 @@
 "QuEra Computing": "other",
 "Quadrillion": "other",
 "Qualcomm": "other",
+"Quantum Space": "other",
 "Qumulo": "other",
 "RAVE Aerospace": "other",
 "ROCKWOOL Group": "other",
@@ -699,6 +703,7 @@
 "SetPoint Medical": "healthcare",
 "Seven Research": "other",
 "SharkNinja": "other",
+"Sharp Electronics": "other",
 "Shield AI": "other",
 "Shure": "other",
 "Siemens": "other",
@@ -746,6 +751,7 @@
 "Synchrony Financial": "finance",
 "Synopsys": "other",
 "Syntax": "other",
+"Syska Hennessy Group": "other",
 "T-Mobile": "other",
 "TJX": "other",
 "TP-ICAP": "finance",
@@ -823,6 +829,7 @@
 "University of Phoenix": "other",
 "UntilLabs": "other",
 "VAST": "other",
+"VSolvit": "other",
 "Valley National Bank": "finance",
 "Vanderlande Industries": "other",
 "Vanguard": "finance",
@@ -864,6 +871,7 @@
 "Workstream": "other",
 "World Mechanics": "other",
 "WorldEngine AI": "other",
+"Woven": "other",
 "Woven by Toyota": "other",
 "Wurl": "other",
 "XPENG Motors": "other",
@@ -1216,6 +1224,10 @@
 "tier": "A",
 "why": "AI work in pharma patient safety fits his clinical AI and software interests."
 },
+"s:85296cc2-e177-4e6b-a942-962f6643c9b5": {
+"tier": "A",
+"why": "Healthcare data science work builds his CS skills while staying close to health outcomes."
+},
 "s:8644fc48-aafa-4fcc-a209-9ed31d507c60": {
 "tier": "A",
 "why": "Research informatics in oncology drug development combines biotech research with data and software skills."
@@ -1375,6 +1387,10 @@
 "s:ba0eee63-4864-48fc-9f54-502941a6ee33": {
 "tier": "A",
 "why": "Precision medicine work connects to his genomics research interest and clinical-facing goals."
+},
+"s:bb4ef25b-c750-4105-b31a-d7fdde364ed7": {
+"tier": "B",
+"why": "Healthcare quality and outcomes analytics offers health-industry exposure, though less technical than data science."
 },
 "s:bfa2a2f7-b844-42b7-9393-91fdde11eea5": {
 "tier": "B",
@@ -1675,6 +1691,10 @@
 "z:Pharmacy-Intern---Grad_R1141394": {
 "tier": "X",
 "why": "Graduate pharmacy internship; not open to an undergraduate."
+},
+"z:Pharmacy-Underwriting-Summer-Internship-Program_26009219": {
+"tier": "B",
+"why": "Pharmacy benefits underwriting gives health-industry business exposure and a look at drug-cost economics."
 },
 "z:Project-Engineer-Co-Op_JR108130": {
 "tier": "B",
