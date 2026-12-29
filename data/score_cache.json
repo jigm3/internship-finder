@@ -2,6 +2,7 @@
 "companies": {
 "42dot": "other",
 "ABB": "other",
+"ALTREN AI": "other",
 "AMCA": "other",
 "AMETEK": "other",
 "AQR Capital Management": "finance",
@@ -26,6 +27,7 @@
 "Akuna Capital University": "finance",
 "Alexander Group": "other",
 "Alexion": "healthcare",
+"All Purpose": "other",
 "Allen Institute": "healthcare",
 "Allstate": "other",
 "Altice USA": "other",
@@ -101,6 +103,7 @@
 "Becton Dickinson": "healthcare",
 "Bedrock Robotics": "other",
 "Beech-Nut Nutrition Company": "other",
+"Beli": "other",
 "Benchling": "healthcare",
 "Bessemer Trust": "finance",
 "BetaNXT": "finance",
@@ -122,6 +125,7 @@
 "Bosch Group": "other",
 "Bosch Home Comfort": "other",
 "Bose": "other",
+"Boston Children's Hospital": "healthcare",
 "Boston Dynamics": "other",
 "Boston Public Health Commission": "healthcare",
 "Boston Scientific": "healthcare",
@@ -190,6 +194,7 @@
 "Clarios": "other",
 "CoBot": "other",
 "CoStar Group": "other",
+"Codal": "other",
 "CodeRabbit": "other",
 "Coherent Corp": "other",
 "Cohesity": "other",
@@ -199,6 +204,7 @@
 "Commonwealth Fusion Systems": "other",
 "Commonwealth of Massachusetts": "other",
 "Composio": "other",
+"Concept": "other",
 "ConnectPrep": "other",
 "Connelly Partners": "other",
 "Constellation Brands": "other",
@@ -217,6 +223,7 @@
 "Crowe": "other",
 "Crusoe": "other",
 "Crystal Dynamics": "other",
+"Cypherpunk": "other",
 "Cyvl": "other",
 "D. E. Shaw": "finance",
 "DLB Associates": "other",
@@ -241,6 +248,7 @@
 "DoorDash": "other",
 "DraftKings": "other",
 "Draper": "other",
+"Dropbox": "other",
 "Dryft": "other",
 "Duetti": "other",
 "DwyerOmega": "other",
@@ -308,10 +316,12 @@
 "GCM Grosvenor": "finance",
 "GE Vernova": "other",
 "GEICO": "other",
+"GROWMARK": "other",
 "GRVTY": "other",
 "GTI Energy": "other",
 "Galaxy": "finance",
 "Galderma": "healthcare",
+"Gallo": "other",
 "Garmin": "other",
 "Garner Health": "healthcare",
 "Gecko Robotics": "other",
@@ -383,8 +393,10 @@
 "Indie": "other",
 "InfiniteQuant": "finance",
 "Infleqtion": "other",
+"Ingersoll Rand": "other",
 "Innovaccer": "healthcare",
 "Innovative Defense Technologies": "other",
+"Institute for Foundation Models": "other",
 "Insulet": "healthcare",
 "Insulet Corporation": "healthcare",
 "Integrate": "other",
@@ -413,6 +425,7 @@
 "KLA Corporation": "other",
 "Kaiser Permanente": "healthcare",
 "Kensho": "other",
+"Keurig Dr Pepper": "other",
 "Keyfactor": "other",
 "Keysight Technologies": "other",
 "KiddeFenwal": "other",
@@ -435,6 +448,7 @@
 "Legend Biotech": "healthcare",
 "Legrand": "other",
 "Leidos": "other",
+"Leonardo DRS": "other",
 "Lifeway": "other",
 "Lightmatter": "other",
 "Lila Sciences": "healthcare",
@@ -461,6 +475,7 @@
 "Marvell": "other",
 "Mass General Brigham": "healthcare",
 "Matic": "other",
+"Maximus": "other",
 "McKinstry": "other",
 "Medline": "healthcare",
 "Member Solutions": "other",
@@ -486,6 +501,7 @@
 "Minitab": "other",
 "Mistral AI": "other",
 "Mitsubishi Electric Research Laboratories": "other",
+"Mobius Logic": "other",
 "Moderna": "healthcare",
 "Modine": "other",
 "Molina Healthcare": "healthcare",
@@ -505,6 +521,7 @@
 "Mubit": "other",
 "Multiply Labs": "healthcare",
 "Muon Space": "other",
+"Murata Americas": "other",
 "Mytra": "other",
 "NASA Jet Propulsion Laboratory": "other",
 "NBCUniversal": "other",
@@ -571,6 +588,7 @@
 "ParetoHealth": "healthcare",
 "Parsons": "other",
 "Parspec": "other",
+"Paylocity": "other",
 "Peak Energy": "other",
 "Penta Group": "other",
 "Peraton": "other",
@@ -594,6 +612,7 @@
 "Preference Model": "other",
 "PricewaterhouseCoopers (PwC)": "other",
 "Primordiant": "other",
+"Progress Rail": "other",
 "Proofpoint": "other",
 "Prophet": "other",
 "Prosper Global": "other",
@@ -611,6 +630,7 @@
 "RAVE Aerospace": "other",
 "ROCKWOOL Group": "other",
 "RTX": "other",
+"RWE": "other",
 "Rambus": "other",
 "Randa Apparel & Accessories": "other",
 "Red Bull": "other",
@@ -859,6 +879,7 @@
 "Zurich Insurance": "other",
 "Zurn Elkay Water Solutions": "other",
 "Zynga": "other",
+"iCIMS": "other",
 "iCapital Network": "finance",
 "iHeartMedia": "other",
 "nLIGHT": "other",
@@ -878,6 +899,10 @@
 "s:09207ab7-f958-4643-9c0d-b22c9ab8bdec": {
 "tier": "A",
 "why": "Analytics dashboards and process automation in pharma leverage his coding skills in life sciences."
+},
+"s:102703bf-9f5d-4b55-b9f0-ebc0623ac0dc": {
+"tier": "A",
+"why": "ML on brain imaging combines his math and CS skills with clinical neuroscience research."
 },
 "s:10347b2a-79ed-4cbc-991c-51a991fedf60": {
 "tier": "A",
@@ -1083,6 +1108,10 @@
 "tier": "B",
 "why": "Digital IT work at a life sciences instrument maker adds biotech industry exposure."
 },
+"s:5452222a-dc6f-48d3-86bf-61a66337d95d": {
+"tier": "A",
+"why": "Directly merges AI and healthcare, matching his AI-assisted tools and clinical AI interests."
+},
 "s:5790dda3-bf43-4374-8285-0e489f257cc6": {
 "tier": "A",
 "why": "Software engineering at a medical diagnostics company builds on his SWE background and medtech interest."
@@ -1167,6 +1196,10 @@
 "tier": "A",
 "why": "Embedded vision engineering for a medical device company builds his CS skills in healthcare."
 },
+"s:7e770186-8504-46c6-9367-f335a57d0572": {
+"tier": "B",
+"why": "Analytics skills transfer to health-system work, though far from clinical or research interests."
+},
 "s:80d48ecc-4b9e-41d2-967e-53b26e73c4f0": {
 "tier": "B",
 "why": "Pharma sales analytics builds health-industry data skills, though less clinical than research roles."
@@ -1211,6 +1244,10 @@
 "tier": "A",
 "why": "AI software work at a genomics company fits his clinical AI and computational biology interests."
 },
+"s:92244b74-0451-4481-bb25-43a1547e0efd": {
+"tier": "A",
+"why": "Combines software skills and premed interest through clinical data systems at a children's hospital."
+},
 "s:93f819bd-78fe-4578-b67f-256a0670daaa": {
 "tier": "B",
 "why": "Product management at an insulin device maker offers medical device industry exposure."
@@ -1234,6 +1271,10 @@
 "s:97313dbe-1dd3-42dd-9223-022a2318d726": {
 "tier": "A",
 "why": "AI/ML work at a surgical robotics company aligns directly with his surgery and clinical AI goals."
+},
+"s:9935aa14-83b8-40e3-986a-50d68aed06e6": {
+"tier": "A",
+"why": "Hospital software engineering builds his SWE experience into healthcare, with clinical exposure."
 },
 "s:9a59ec28-8721-4bbd-918b-da4f9c7eb7b8": {
 "tier": "A",
@@ -1302,6 +1343,10 @@
 "s:b0d0060c-2d0c-4a83-874e-ea2eb2436956": {
 "tier": "A",
 "why": "Healthcare data interchange work; builds data and health IT skills at a major payer."
+},
+"s:b21f6463-ceaf-4556-b729-89471b41e9c3": {
+"tier": "B",
+"why": "Hospital innovation work gives health-system exposure while his tech skills apply to care delivery."
 },
 "s:b297a1b8-72ee-4294-bfc7-b1b54200763b": {
 "tier": "A",
@@ -1394,6 +1439,10 @@
 "s:d4529ce3-ca7e-4ad1-bcec-0b22c5095bf6": {
 "tier": "B",
 "why": "Pharma commercial analytics builds data skills applicable to health industry work alongside his CS background."
+},
+"s:d73c6bee-29fe-40ab-968c-2fea38d5e318": {
+"tier": "A",
+"why": "Clinical research data work builds his math/CS skills alongside hospital clinical exposure."
 },
 "s:d758e83a-11e4-44be-9758-0accaa82c352": {
 "tier": "A",
@@ -1507,6 +1556,10 @@
 "tier": "B",
 "why": "Health system product operations bridges healthcare delivery with his software and product interests."
 },
+"s:fba5a324-a488-4190-a5d7-645e4e5c3706": {
+"tier": "A",
+"why": "Applies AI to in vivo lab workflows, pairing his CS skills with genetics research."
+},
 "s:fe876549-f88f-433e-a202-336319e2be2e": {
 "tier": "A",
 "why": "Pharma data analytics and digital tools use his software skills in life sciences."
@@ -1558,6 +1611,10 @@
 "z:744000168821019": {
 "tier": "A",
 "why": "AI research at a surgical robotics company combines his CS skills with medical devices and surgery interests."
+},
+"z:744000169163197": {
+"tier": "A",
+"why": "Surgical robotics RL work fits his medical-device interest and surgical career goal."
 },
 "z:Co-op_JR-214871": {
 "tier": "B",
