@@ -244,6 +244,7 @@
 "Dexcom": "healthcare",
 "Direct Agents": "other",
 "Divergent Technologies": "other",
+"Doctors Without Borders": "healthcare",
 "DocuSign": "other",
 "Docusign": "other",
 "Domino Data Lab": "other",
@@ -804,6 +805,7 @@
 "Toll Brothers": "other",
 "Tonic": "other",
 "Toshiba America Electronic Components": "other",
+"Toshiba America Electronic Components, Inc": "other",
 "Tower Research Capital": "finance",
 "Toyota Research Institute": "other",
 "Trace Labs": "other",
@@ -894,6 +896,7 @@
 "iCIMS": "other",
 "iCapital Network": "finance",
 "iHeartMedia": "other",
+"iManage": "other",
 "nLIGHT": "other",
 "onepot": "other",
 "onsemi": "other",
@@ -1624,6 +1627,10 @@
 "tier": "A",
 "why": "Rare-disease biopharma internship; fits his genetics research and eventual clinical interests."
 },
+"z:5518942008": {
+"tier": "B",
+"why": "Global health NGO; science communication suits his global health interest and research outreach."
+},
 "z:744000168004679": {
 "tier": "B",
 "why": "Surgical robotics company; marketing exposure to medical devices, aligns with his surgery interest."
@@ -1775,6 +1782,10 @@
 "z:greenhouse-biohub-8400682": {
 "tier": "X",
 "why": "Research Scientist internships usually require current PhD enrollment, so likely not open to undergraduates."
+},
+"z:jobs": {
+"tier": "B",
+"why": "Health-insurer pharmacy exposure; touches drug access and clinical operations, bridging premed and health-tech interests."
 },
 "z:oracle-atlantic-health-34824": {
 "tier": "A",
