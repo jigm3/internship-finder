@@ -459,6 +459,7 @@
 "Live Nation": "other",
 "Live Nation Entertainment": "other",
 "Lockheed Martin": "other",
+"Loop": "other",
 "Lucid Motors": "other",
 "Lumentum": "other",
 "Lutron Electronics": "other",
@@ -629,6 +630,7 @@
 "QuEra Computing": "other",
 "Quadrillion": "other",
 "Qualcomm": "other",
+"Qualitest": "healthcare",
 "Quantum Space": "other",
 "Qumulo": "other",
 "RAVE Aerospace": "other",
@@ -678,6 +680,7 @@
 "SRI International": "other",
 "STMicroelectronics": "other",
 "STV": "other",
+"SWD INC": "other",
 "SageSure": "other",
 "Salesforce": "other",
 "Sallie Mae": "finance",
@@ -756,6 +759,7 @@
 "TJX": "other",
 "TP-ICAP": "finance",
 "TRC Companies": "other",
+"TSC": "other",
 "TTM Technologies": "other",
 "Tahoe Therapeutics": "healthcare",
 "Take Two": "other",
@@ -1204,6 +1208,10 @@
 "tier": "A",
 "why": "Embedded vision engineering for a medical device company builds his CS skills in healthcare."
 },
+"s:7a96e9a3-bd1e-4fb6-8910-7c6ce34b490a": {
+"tier": "X",
+"why": ""
+},
 "s:7e770186-8504-46c6-9367-f335a57d0572": {
 "tier": "B",
 "why": "Analytics skills transfer to health-system work, though far from clinical or research interests."
@@ -1271,6 +1279,10 @@
 "s:9582c4ee-4d88-47d4-8b67-db20474e723a": {
 "tier": "A",
 "why": "Software engineering in health-tech directly builds his CS background alongside healthcare exposure."
+},
+"s:964271e2-6aac-4348-ad5c-8d07a686ea30": {
+"tier": "X",
+"why": ""
 },
 "s:967005eb-f830-4e31-9967-34d42c0c806e": {
 "tier": "A",
