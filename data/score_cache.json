@@ -361,6 +361,7 @@
 "HRL Laboratories": "other",
 "HUD": "other",
 "Hadrian": "other",
+"Haemonetics": "healthcare",
 "Handshake": "other",
 "Happyrobot": "other",
 "Harbinger Motors": "other",
@@ -773,6 +774,7 @@
 "Teledyne": "other",
 "Tencent": "other",
 "Tenstorrent": "other",
+"Terac": "other",
 "Teradyne": "other",
 "TerraForm Power": "other",
 "TerraPower": "other",
@@ -830,6 +832,7 @@
 "Ulteig": "other",
 "Underwriters Laboratories": "other",
 "Unisys": "other",
+"United Airlines": "other",
 "Universal Health Services": "healthcare",
 "University Corporation for Atmospheric Research": "other",
 "University of Phoenix": "other",
@@ -903,6 +906,10 @@
 "tarte cosmetics": "other"
 },
 "listings": {
+"s:042429df-22ed-4bf4-b86e-05716343d4da": {
+"tier": "A",
+"why": "Medical device software R&D combines his SWE experience with health-tech and clinical product development."
+},
 "s:048f06f7-cfb7-4d36-a4ed-f717dd172112": {
 "tier": "B",
 "why": "Health and wellness data analytics, though at a food company, touches his health-data interests."
@@ -1479,6 +1486,10 @@
 "tier": "A",
 "why": "Software engineering at a life sciences and diagnostics company; fits his CS track."
 },
+"s:da164d6b-0ed9-42d4-8706-fc43682a44ae": {
+"tier": "A",
+"why": "Data analytics at a medtech company builds his CS skills while exposing him to clinical product operations."
+},
 "s:dc947ab9-8c33-459e-a9c0-cda0637fb5a5": {
 "tier": "A",
 "why": "Applied clinical AI research combines his CS skills with clinical exposure and medicine interest."
@@ -1622,6 +1633,18 @@
 "z:35466": {
 "tier": "B",
 "why": "Health system donor work gives insight into hospital operations and mission-driven healthcare administration."
+},
+"z:35566": {
+"tier": "B",
+"why": "Clinical internal audit offers hospital operations and clinical-process exposure, with a finance-adjacent angle."
+},
+"z:35568": {
+"tier": "B",
+"why": "Health system distribution operations offers healthcare exposure, though it is not clinical or software-focused."
+},
+"z:35578": {
+"tier": "B",
+"why": "Health system communications role gives healthcare industry exposure, but it is not technical or clinical."
 },
 "z:44ACCFCE47": {
 "tier": "A",
