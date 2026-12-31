@@ -1200,6 +1200,10 @@
 "tier": "B",
 "why": "Hardware engineering at a life-sciences company; health-industry engineering rather than software."
 },
+"s:66ff1643-ca2d-40fa-b776-a8e795b3eaee": {
+"tier": "A",
+"why": "Medical device company (bioelectronic therapies) systems work fits his device interest and CS-engineering background."
+},
 "s:6b8e3394-dd09-4734-be54-025c5d544c77": {
 "tier": "A",
 "why": "Frontend health-tech engineering builds on his existing software experience with healthcare users."
@@ -1379,6 +1383,10 @@
 "s:ad26bc9a-163b-4cd2-9ac6-a5417323f472": {
 "tier": "X",
 "why": ""
+},
+"s:ae164eef-6d7f-45ac-add2-2ec2dd6d8d05": {
+"tier": "A",
+"why": "Electrical engineering on implantable medical devices combines his technical skills with clinical-device exposure."
 },
 "s:af65cbd5-11f8-4a7d-a45a-939597dd3471": {
 "tier": "A",
