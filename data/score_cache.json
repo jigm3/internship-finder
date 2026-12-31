@@ -137,6 +137,7 @@
 "Bristol Myers Squibb": "healthcare",
 "Brookhaven Lab": "other",
 "Brooklyn Public Library": "other",
+"Brooks Running": "other",
 "Brown & Brown Insurance": "other",
 "Build AI": "other",
 "Burford Capital": "finance",
@@ -235,6 +236,7 @@
 "DTCC": "other",
 "DV Trading": "finance",
 "DZYNE Technologies": "other",
+"Dalio Family Office": "finance",
 "Danaher": "healthcare",
 "Data Device Corporation": "other",
 "DataRobot": "other",
@@ -336,6 +338,7 @@
 "General Motors": "other",
 "Genius AI": "other",
 "Genius Sports": "other",
+"Genmab": "healthcare",
 "Glenmede": "finance",
 "Global Partners": "other",
 "GlobalFoundries": "other",
@@ -561,6 +564,7 @@
 "Notion": "other",
 "Novacore": "other",
 "Nowadays": "other",
+"Nuro": "other",
 "Obsidian Entertainment": "other",
 "OceanFirst Bank": "finance",
 "OceanX": "other",
@@ -833,6 +837,7 @@
 "Underwriters Laboratories": "other",
 "Unisys": "other",
 "United Airlines": "other",
+"Univera Healthcare": "healthcare",
 "Universal Health Services": "healthcare",
 "University Corporation for Atmospheric Research": "other",
 "University of Phoenix": "other",
@@ -859,6 +864,7 @@
 "Vizient": "healthcare",
 "Voyager Technologies": "other",
 "W.W. Grainger": "other",
+"WCIRB California": "other",
 "WSP": "other",
 "Waabi": "other",
 "Warp Sciences": "other",
@@ -938,6 +944,10 @@
 "tier": "B",
 "why": "Technical product role at a health insurer blends his software skills with healthcare operations."
 },
+"s:1236f25c-0ee5-4b73-a6fc-70907fc33333": {
+"tier": "A",
+"why": "Data engineering at a biotech uses his CS skills in a life sciences setting."
+},
 "s:14448cc0-3d1c-4951-95e8-357816e7a042": {
 "tier": "A",
 "why": "Clinical trial biometrics blends his math and coding skills with real clinical research exposure."
@@ -965,6 +975,10 @@
 "s:15bb018d-b34c-43c5-aedd-34e5959886e6": {
 "tier": "A",
 "why": "Research assistant on AI drug discovery; directly matches his computational biology interest."
+},
+"s:17193f64-85ce-4d8f-adb7-ade127070c87": {
+"tier": "A",
+"why": "AI engineering at a health insurer builds his software skills and clinical AI interest."
 },
 "s:178bbde3-d9d1-45d3-94ad-d23198485a0b": {
 "tier": "A",
@@ -1390,6 +1404,10 @@
 "tier": "A",
 "why": "Hands-on healthcare data work at a major health system builds his CS and clinical-data interests."
 },
+"s:b4e2e050-691f-4833-8da0-0b725c8c0f22": {
+"tier": "X",
+"why": ""
+},
 "s:b4f52e3b-9a54-4ce0-bbb1-d59d075d0962": {
 "tier": "B",
 "why": "Health and wellness data work fits his analytics skills and interest in population health."
@@ -1562,6 +1580,10 @@
 "tier": "A",
 "why": "Medical device software work combines his CS strength with clinical and device exposure."
 },
+"s:f5473b6e-8945-4a40-95e8-806380cd1ed8": {
+"tier": "A",
+"why": "Clinical biomarker analytics at a biotech matches his genetics research and computational biology interests."
+},
 "s:f6922c6c-c6de-4955-8617-ed66b1eea2a6": {
 "tier": "A",
 "why": "Data management in a rare-disease biotech pairs his data and CS skills with life sciences."
@@ -1601,6 +1623,10 @@
 "s:fba5a324-a488-4190-a5d7-645e4e5c3706": {
 "tier": "A",
 "why": "Applies AI to in vivo lab workflows, pairing his CS skills with genetics research."
+},
+"s:fcce3234-0f40-450a-9fc1-d2295c6bd71a": {
+"tier": "A",
+"why": "Data and technology work inside a biotech pairs his software background with life sciences."
 },
 "s:fe876549-f88f-433e-a202-336319e2be2e": {
 "tier": "A",
