@@ -153,6 +153,7 @@
 "CIBC": "finance",
 "CLEAR": "other",
 "CME Group": "other",
+"CNH Industrial": "other",
 "CTGT": "other",
 "CVS Health": "healthcare",
 "CYLNDR Studios": "other",
@@ -194,6 +195,7 @@
 "City of Mountain View": "other",
 "City of Philadelphia": "other",
 "City of Redlands": "other",
+"City of Seattle": "other",
 "Clarios": "other",
 "CoBot": "other",
 "CoStar Group": "other",
@@ -1707,6 +1709,10 @@
 "z:744000169163197": {
 "tier": "A",
 "why": "Surgical robotics RL work fits his medical-device interest and surgical career goal."
+},
+"z:744000169536417": {
+"tier": "B",
+"why": "Surgical robotics company; links his surgery goal and medical device interest to market access work."
 },
 "z:Co-op_JR-214871": {
 "tier": "B",
