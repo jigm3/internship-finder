@@ -7,6 +7,7 @@
 "AMETEK": "other",
 "AQR Capital Management": "finance",
 "ASML": "other",
+"ASTM International": "other",
 "AXA": "other",
 "AXQ Capital": "finance",
 "AbbVie": "healthcare",
@@ -1809,6 +1810,10 @@
 "z:Summer-2027-Patient-Marketing-Intern--Hypophosphatasia--HCP_R-267194-1": {
 "tier": "B",
 "why": "Pharma commercial role gives healthcare industry exposure, though it is marketing rather than clinical."
+},
+"z:Summer-Intern-2027--Formulation-Development_REQ-31427": {
+"tier": "A",
+"why": "Pharma lab research on drug formulation complements his genetics lab work and premed path."
 },
 "z:Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279": {
 "tier": "B",
